@@ -39,3 +39,7 @@ The original experimental workspaces were read only. A before/after inventory of
 ## Interpretation limits
 
 Escape and arrival are different outcomes. Means conditioned on paired successes exclude failures and must be read alongside failure counts. Control cycles are not calibrated seconds. The authors’ original seeds were unavailable, whole-rover clearance is unverified, and the upstream code’s public redistribution licence remains unresolved. See README and NOTICE.
+
+The first simulator run downloads pinned upstream files. If GitHub’s raw-file endpoint fails, the downloader uses GitHub’s contents API for the same commit and verifies the same SHA-256. This addresses connection resets observed during clean-folder installation checks; it does not change experimental code.
+
+Final distribution checks also passed in separate clean folders containing only the Git payload and the downloader patch, using the already-verified dependency environments. Quick demonstrations and table/figure regeneration required neither the original workspace nor the full frozen-input archive. The API fallback was independently exercised for all four upstream files and all checksums matched.

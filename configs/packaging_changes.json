@@ -10,5 +10,6 @@
   "verification_replays": [
     "src/replay_failures.py",
     "src/verify_turn_decisions.py"
-  ]
+  ],
+  "upstream_download_fallback": "When the raw GitHub endpoint fails, fetch the same file from the official GitHub contents API at the pinned commit. Preserve SHA-256 validation; no simulator or experiment logic changes."
 }

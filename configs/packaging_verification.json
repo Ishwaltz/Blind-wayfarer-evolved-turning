@@ -52,5 +52,28 @@
       "returncode": 0,
       "seconds": 2.3709513970025
     }
-  ]
+  ],
+  "clean_distribution_check": {
+    "source": "Git-tracked payload and upstream-download fallback patch in a separate clean folder; verified dependency environment reused.",
+    "original_workspace_or_release_archive_required": false,
+    "checks": [
+      {
+        "command": "python run_experiment.py --quick",
+        "returncode": 0,
+        "seconds": 29.21
+      },
+      {
+        "command": "python reproduce_results.py",
+        "returncode": 0,
+        "seconds": 18.82
+      }
+    ]
+  },
+  "upstream_api_fallback_check": {
+    "same_downloader_in_all_four_repositories": true,
+    "downloaded_files": 4,
+    "all_sha256_verified": true,
+    "raw_failures_simulated": 4,
+    "api_requests": 4
+  }
 }
