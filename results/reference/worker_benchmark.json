@@ -1,0 +1,23 @@
+{
+  "selected_workers": 20,
+  "results": [
+    {
+      "workers": 20,
+      "episodes": 1280,
+      "seconds": 3.896237886045128,
+      "episodes_per_second": 328.5220352136308
+    },
+    {
+      "workers": 24,
+      "episodes": 1280,
+      "seconds": 4.046615611296147,
+      "episodes_per_second": 316.3137107529744
+    },
+    {
+      "workers": 28,
+      "episodes": 1280,
+      "seconds": 4.657909767702222,
+      "episodes_per_second": 274.80137311277986
+    }
+  ]
+}

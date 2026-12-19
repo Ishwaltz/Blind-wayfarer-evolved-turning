@@ -1,0 +1,50 @@
+[
+  {
+    "run_index": 0,
+    "seed": 73103,
+    "best_validation_score": [
+      0,
+      0,
+      -0.0020868930526954797,
+      -0.0020868930526954797,
+      -0.0021964226731910463,
+      20,
+      0.0
+    ],
+    "best_validation_generation": 30,
+    "best_validation_genome": "evolution/run_1/best_validation_genome.npy",
+    "next_generation": 150
+  },
+  {
+    "run_index": 1,
+    "seed": 73151,
+    "best_validation_score": [
+      0,
+      0,
+      -0.002151960692799278,
+      -0.002151960692799278,
+      -0.003228659170517105,
+      15,
+      0.0
+    ],
+    "best_validation_generation": 80,
+    "best_validation_genome": "evolution/run_2/best_validation_genome.npy",
+    "next_generation": 150
+  },
+  {
+    "run_index": 2,
+    "seed": 73211,
+    "best_validation_score": [
+      0,
+      0,
+      -0.0019175518278073463,
+      -0.0019175518278073463,
+      -0.0019283240439761603,
+      0,
+      0.0
+    ],
+    "best_validation_generation": 20,
+    "best_validation_genome": "evolution/run_3/best_validation_genome.npy",
+    "next_generation": 150
+  }
+]

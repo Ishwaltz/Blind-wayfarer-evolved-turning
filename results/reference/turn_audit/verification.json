@@ -1,0 +1,18 @@
+{
+  "replayed_trials": 4000,
+  "counts": {
+    "first": 66111,
+    "first_below30": 62302,
+    "repeat_above30": 43418,
+    "repeat": 43418
+  },
+  "elapsed_seconds": 47.056021616997896,
+  "expected": {
+    "first": 66111,
+    "repeat": 43418,
+    "first_below30": 62302,
+    "repeat_above30": 43418
+  },
+  "matched": true,
+  "training_rerun": false
+}

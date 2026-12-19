@@ -1,0 +1,40 @@
+{
+  "rules": [
+    {
+      "name": "Clockwise 10°–50°",
+      "id": "clockwise_10_50",
+      "original_identifier": "AT1.0"
+    },
+    {
+      "name": "Counterclockwise 10°–50°",
+      "id": "counterclockwise_10_50",
+      "original_identifier": "AT1.1"
+    },
+    {
+      "name": "Repeated 10°",
+      "id": "repeated_10",
+      "original_identifier": "AT1.2"
+    },
+    {
+      "name": "Cyclic 30°–10°–10°",
+      "id": "cyclic_30_10_10",
+      "original_identifier": "AT1.2.1"
+    },
+    {
+      "name": "Repeated 25°",
+      "id": "repeated_25",
+      "original_identifier": "AT1.2.2"
+    },
+    {
+      "name": "Heading-gated 25°",
+      "id": "heading_gated_25",
+      "original_identifier": "AT1.3"
+    }
+  ],
+  "historical_note": "The 20-degree predecessor of Repeated 25° is not one of the six rules in the final report. It is not relabelled as a 25-degree result.",
+  "studies": {
+    "adaptive_rule_discovery_v2": "feedback rule-discovery pilot",
+    "adaptive_turning_full_v3": "full-journey evolutionary study",
+    "evolutionary_discovery": "earlier evolutionary search"
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "selected_run": 2,
+  "selected_generation": 80,
+  "validation_score": [
+    0,
+    0,
+    -0.002151960692799278,
+    -0.002151960692799278,
+    -0.003228659170517105,
+    15,
+    0.0
+  ],
+  "tests": {
+    "new_test": {
+      "split": "new_test",
+      "scenarios": 2000,
+      "baseline_successes": 1994,
+      "policy_successes": 1992,
+      "new_failures": 2,
+      "rescues": 0,
+      "mean_cycle_change": 2.308734939759036,
+      "cycle_change_layout_clustered_95_interval": [
+        -3.409829488465396,
+        8.113352557673018
+      ],
+      "mean_path_change_px": 1.2530120481927711,
+      "path_change_layout_clustered_95_interval_px": [
+        -6.122479939819458,
+        8.930804914744233
+      ]
+    },
+    "original_test": {
+      "split": "original_test",
+      "scenarios": 1000,
+      "baseline_successes": 997,
+      "policy_successes": 996,
+      "new_failures": 1,
+      "rescues": 0,
+      "mean_cycle_change": -2.317269076305221,
+      "cycle_change_layout_clustered_95_interval": [
+        -7.429718875502008,
+        3.0492720883534075
+      ],
+      "mean_path_change_px": -4.588353413654619,
+      "path_change_layout_clustered_95_interval_px": [
+        -11.371536144578313,
+        2.380697791164643
+      ]
+    }
+  }
+}

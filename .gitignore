@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.cache/
+.upstream/
+results/cache/
+results/reruns/
+results/environments/
+data/full/
+*.tmp
+
+data/earlier/
+data/saved_local/

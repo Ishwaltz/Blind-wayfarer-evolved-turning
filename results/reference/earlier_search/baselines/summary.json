@@ -1,0 +1,22 @@
+{
+  "training": {
+    "scenarios": 4000,
+    "successes": 3994,
+    "elapsed_s": 0.017379858996719122
+  },
+  "validation": {
+    "scenarios": 1000,
+    "successes": 1000,
+    "elapsed_s": 0.018466776236891747
+  },
+  "new_test": {
+    "scenarios": 2000,
+    "successes": 1994,
+    "elapsed_s": 0.008637229911983013
+  },
+  "original_test": {
+    "scenarios": 1000,
+    "successes": 997,
+    "elapsed_s": 0.004271688871085644
+  }
+}

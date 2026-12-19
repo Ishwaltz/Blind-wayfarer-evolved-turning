@@ -1,0 +1,241 @@
+{
+  "candidates": [
+    {
+      "name": "recurrent_run1_g130_c45",
+      "kind": "genome",
+      "file": "results/reference/training/recurrent_run1/g130_c45.npy",
+      "spec": {
+        "kind": "recurrent",
+        "groups": [
+          "heading",
+          "progress",
+          "contact_stage",
+          "previous_action",
+          "turn_counter"
+        ]
+      }
+    },
+    {
+      "name": "recurrent_run2_g140_c41",
+      "kind": "genome",
+      "file": "results/reference/training/recurrent_run2/g140_c41.npy",
+      "spec": {
+        "kind": "recurrent",
+        "groups": [
+          "heading",
+          "progress",
+          "contact_stage",
+          "previous_action",
+          "turn_counter"
+        ]
+      }
+    },
+    {
+      "name": "recurrent_run3_g040_c15",
+      "kind": "genome",
+      "file": "results/reference/training/recurrent_run3/g040_c15.npy",
+      "spec": {
+        "kind": "recurrent",
+        "groups": [
+          "heading",
+          "progress",
+          "contact_stage",
+          "previous_action",
+          "turn_counter"
+        ]
+      }
+    },
+    {
+      "name": "stateless_run1_g140_c63",
+      "kind": "genome",
+      "file": "results/reference/training/stateless_run1/g140_c63.npy",
+      "spec": {
+        "kind": "stateless",
+        "groups": [
+          "heading",
+          "progress",
+          "contact_stage",
+          "previous_action",
+          "turn_counter"
+        ]
+      }
+    },
+    {
+      "name": "stateless_run2_g090_c24",
+      "kind": "genome",
+      "file": "results/reference/training/stateless_run2/g090_c24.npy",
+      "spec": {
+        "kind": "stateless",
+        "groups": [
+          "heading",
+          "progress",
+          "contact_stage",
+          "previous_action",
+          "turn_counter"
+        ]
+      }
+    },
+    {
+      "name": "stateless_run3_g001_c26",
+      "kind": "genome",
+      "file": "results/reference/training/stateless_run3/g001_c26.npy",
+      "spec": {
+        "kind": "stateless",
+        "groups": [
+          "heading",
+          "progress",
+          "contact_stage",
+          "previous_action",
+          "turn_counter"
+        ]
+      }
+    },
+    {
+      "name": "simple_run1_g010_c19",
+      "kind": "genome",
+      "file": "results/reference/training/simple_run1/g010_c19.npy",
+      "spec": {
+        "kind": "tree",
+        "groups": [
+          "heading",
+          "progress",
+          "contact_stage",
+          "previous_action",
+          "turn_counter"
+        ],
+        "history": 2
+      }
+    },
+    {
+      "name": "simple_run2_g080_c29",
+      "kind": "genome",
+      "file": "results/reference/training/simple_run2/g080_c29.npy",
+      "spec": {
+        "kind": "tree",
+        "groups": [
+          "heading",
+          "progress",
+          "contact_stage",
+          "previous_action",
+          "turn_counter"
+        ],
+        "history": 2
+      }
+    },
+    {
+      "name": "simple_run3_g080_c27",
+      "kind": "genome",
+      "file": "results/reference/training/simple_run3/g080_c27.npy",
+      "spec": {
+        "kind": "tree",
+        "groups": [
+          "heading",
+          "progress",
+          "contact_stage",
+          "previous_action",
+          "turn_counter"
+        ],
+        "history": 2
+      }
+    },
+    {
+      "name": "distilled_h1_d3_balanced",
+      "kind": "distilled",
+      "file": "results/reference/distillation/distilled_h1_d3_balanced.pkl",
+      "history": 1,
+      "depth": 3,
+      "class_weight": "balanced",
+      "training_agreement": 0.5738284703801945,
+      "constant30_agreement": 0.03274120515499826,
+      "selection": {
+        "rank": [
+          0,
+          0,
+          0,
+          -99.272
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -99.272,
+        "mean_path_change": -37.62,
+        "non30_fraction": 0.9630923513213596,
+        "exploration_score": -99.272
+      }
+    },
+    {
+      "name": "fixed10",
+      "kind": "constant",
+      "angle": 10
+    },
+    {
+      "name": "fixed15",
+      "kind": "constant",
+      "angle": 15
+    },
+    {
+      "name": "fixed20",
+      "kind": "constant",
+      "angle": 20
+    },
+    {
+      "name": "fixed25",
+      "kind": "constant",
+      "angle": 25
+    },
+    {
+      "name": "fixed30",
+      "kind": "constant",
+      "angle": 30
+    },
+    {
+      "name": "fixed35",
+      "kind": "constant",
+      "angle": 35
+    },
+    {
+      "name": "fixed40",
+      "kind": "constant",
+      "angle": 40
+    },
+    {
+      "name": "fixed45",
+      "kind": "constant",
+      "angle": 45
+    },
+    {
+      "name": "fixed50",
+      "kind": "constant",
+      "angle": 50
+    },
+    {
+      "name": "frequency_matched_random",
+      "kind": "random",
+      "probabilities": [
+        0.015708920566974923,
+        0.5324879861083067,
+        0.023018212655978677,
+        0.001453781851956548,
+        0.031740903767717966,
+        0.007632354722771877,
+        0.13972458910471267,
+        0.24791018858781247,
+        0.0003230626337681218
+      ]
+    }
+  ],
+  "primary": {
+    "learned": "stateless_run1_g140_c63",
+    "simple": "distilled_h1_d3_balanced",
+    "fixed": "fixed15",
+    "random": "frequency_matched_random",
+    "recurrent": "recurrent_run2_g140_c41",
+    "stateless": "stateless_run1_g140_c63"
+  },
+  "information": {
+    "triggered": false,
+    "reason": "No selection-set improvement unique to a complex candidate; no claim that information is insufficient.",
+    "selected": null
+  },
+  "selected_without_final_outcomes": true
+}

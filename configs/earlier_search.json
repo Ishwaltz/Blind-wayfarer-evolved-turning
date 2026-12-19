@@ -1,0 +1,47 @@
+{
+  "protocol_version": "1.0",
+  "rover": "Forest Rover",
+  "robot_width_pixels": 8,
+  "robot_height_pixels": 8,
+  "horizon_control_cycles": 8100,
+  "control_frequency_hz": 90,
+  "metres_per_pixel": 0.05,
+  "trials_per_layout": 2,
+  "noise_seed_rule": "100000 + 2 * layout + trial",
+  "splits": {
+    "training": {"start_layout": 1000, "layouts": 2000},
+    "validation": {"start_layout": 3000, "layouts": 500},
+    "new_test": {"start_layout": 3500, "layouts": 1000},
+    "original_test": {"start_layout": 0, "layouts": 500}
+  },
+  "actions_degrees": [10, 15, 20, 25, 30, 35, 40, 45, 50],
+  "policy": {
+    "observation_size": 13,
+    "hidden_size": 16
+  },
+  "counterfactual": {
+    "max_events_per_layout": 5,
+    "max_events": 10000,
+    "minimum_oracle_benefit_fraction": 0.05,
+    "meaningful_cycle_reduction_fraction": 0.05,
+    "bootstrap_replicates": 2000
+  },
+  "evolution": {
+    "independent_runs": 3,
+    "population": 64,
+    "generations": 150,
+    "parents": 8,
+    "training_layouts_per_generation": 128,
+    "validation_interval_generations": 10,
+    "validation_candidates": 8,
+    "mutation_sigma_start": 0.22,
+    "mutation_sigma_end": 0.05,
+    "seeds": [73103, 73151, 73211]
+  },
+  "execution": {
+    "worker_candidates": [20, 24, 28],
+    "default_workers": 20,
+    "checkpoint_every_generation": true,
+    "maximum_result_storage_gib": 5
+  }
+}

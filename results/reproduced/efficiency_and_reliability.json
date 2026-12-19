@@ -1,0 +1,19 @@
+{
+  "paired_arrivals": 3919,
+  "both_improved": 1553,
+  "median_cycle_change": 2.0,
+  "faster": 1578,
+  "slower": 2203,
+  "faster_mean_saving": 108.76932826362484,
+  "slower_mean_added": 57.36495687698593,
+  "shorter_but_slower": 926,
+  "arrival_change_percentage_points": 1.25,
+  "arrival_change_ci": [
+    0.8,
+    1.7
+  ],
+  "baseline_mean_path_m": 64.66949476907374,
+  "tree_mean_path_m": 63.20692778770095,
+  "baseline_mean_cycles": 1152.1074253636132,
+  "tree_mean_cycles": 1140.5577953559582
+}

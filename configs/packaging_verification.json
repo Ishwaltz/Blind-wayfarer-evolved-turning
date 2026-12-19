@@ -1,0 +1,56 @@
+{
+  "python": "3.12.3",
+  "os": "Linux",
+  "cpu": "AMD Ryzen 7 7435HS",
+  "run_from_outside_repository": true,
+  "commands": [
+    {
+      "command": [
+        "python",
+        "-m",
+        "pip",
+        "check"
+      ],
+      "returncode": 0,
+      "seconds": 0.40954014000089956
+    },
+    {
+      "command": [
+        "python",
+        "run_experiment.py",
+        "--quick"
+      ],
+      "returncode": 0,
+      "seconds": 3.5098455250008556
+    },
+    {
+      "command": [
+        "python",
+        "reproduce_results.py"
+      ],
+      "returncode": 0,
+      "seconds": 18.412671267000405
+    },
+    {
+      "command": [
+        "python",
+        "-I",
+        "-m",
+        "pytest",
+        "tests",
+        "-q"
+      ],
+      "returncode": 0,
+      "seconds": 1.7614404589985497
+    },
+    {
+      "command": [
+        "python",
+        "src/earlier_search/evaluate_saved.py",
+        "--quick"
+      ],
+      "returncode": 0,
+      "seconds": 2.3709513970025
+    }
+  ]
+}

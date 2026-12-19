@@ -1,0 +1,49 @@
+{
+  "source_run": 2,
+  "source_generation": 80,
+  "tree_depth": 4,
+  "tree_leaves": 9,
+  "training_decisions": 170617,
+  "validation_decisions": 40968,
+  "training_action_fidelity": 0.8605121412285998,
+  "validation_action_fidelity": 0.8566198008201523,
+  "rules": "|--- previous_angle_scaled <= -0.62\n|   |--- class: 10\n|--- previous_angle_scaled >  -0.62\n|   |--- cos_heading_change <= 1.00\n|   |   |--- cos_heading_change <= -0.57\n|   |   |   |--- sin_target_error <= -0.00\n|   |   |   |   |--- class: 50\n|   |   |   |--- sin_target_error >  -0.00\n|   |   |   |   |--- class: 25\n|   |   |--- cos_heading_change >  -0.57\n|   |   |   |--- log_forward_cycles <= 0.89\n|   |   |   |   |--- class: 30\n|   |   |   |--- log_forward_cycles >  0.89\n|   |   |   |   |--- class: 20\n|   |--- cos_heading_change >  1.00\n|   |   |--- blocked_right <= 0.50\n|   |   |   |--- cos_target_error <= 1.00\n|   |   |   |   |--- class: 30\n|   |   |   |--- cos_target_error >  1.00\n|   |   |   |   |--- class: 40\n|   |   |--- blocked_right >  0.50\n|   |   |   |--- cos_target_error <= 0.99\n|   |   |   |   |--- class: 30\n|   |   |   |--- cos_target_error >  0.99\n|   |   |   |   |--- class: 45\n",
+  "tests": {
+    "new_test": {
+      "split": "new_test",
+      "scenarios": 2000,
+      "baseline_successes": 1994,
+      "policy_successes": 1991,
+      "new_failures": 3,
+      "rescues": 0,
+      "mean_cycle_change": -7.3525866398794575,
+      "cycle_change_layout_clustered_95_interval": [
+        -19.843373493975903,
+        5.0919804216867375
+      ],
+      "mean_path_change_px": -13.773480662983426,
+      "path_change_layout_clustered_95_interval_px": [
+        -30.25377761044177,
+        2.323857931726902
+      ]
+    },
+    "original_test": {
+      "split": "original_test",
+      "scenarios": 1000,
+      "baseline_successes": 997,
+      "policy_successes": 998,
+      "new_failures": 0,
+      "rescues": 1,
+      "mean_cycle_change": 3.9167502507522567,
+      "cycle_change_layout_clustered_95_interval": [
+        -14.157314629258517,
+        19.786623246492983
+      ],
+      "mean_path_change_px": 0.827482447342026,
+      "path_change_layout_clustered_95_interval_px": [
+        -23.161497995991986,
+        22.24358717434869
+      ]
+    }
+  }
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "item": "Table 7: Learned feedforward policy",
+    "matched": true,
+    "computed": [
+      3997,
+      3984,
+      13,
+      3,
+      62,
+      8,
+      3922,
+      1.21,
+      0.63,
+      1.76,
+      6.98,
+      -1.69,
+      15.05
+    ],
+    "report": [
+      3997,
+      3984,
+      13,
+      3,
+      62,
+      8,
+      3922,
+      1.21,
+      0.63,
+      1.76,
+      6.98,
+      -1.69,
+      15.05
+    ]
+  },
+  {
+    "item": "Table 7: Extracted depth-three tree",
+    "matched": true,
+    "computed": [
+      3995,
+      3980,
+      15,
+      5,
+      61,
+      11,
+      3919,
+      1.46,
+      0.97,
+      1.97,
+      11.55,
+      4.18,
+      19.16
+    ],
+    "report": [
+      3995,
+      3980,
+      15,
+      5,
+      61,
+      11,
+      3919,
+      1.46,
+      0.97,
+      1.97,
+      11.55,
+      4.18,
+      19.16
+    ]
+  },
+  {
+    "item": "Page 4 paired-arrival counts",
+    "matched": true
+  },
+  {
+    "item": "Independent repeat",
+    "matched": true
+  },
+  {
+    "item": "Table 8 exact exported tree features and thresholds",
+    "matched": true
+  }
+]

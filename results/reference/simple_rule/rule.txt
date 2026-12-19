@@ -1,0 +1,19 @@
+if lag0_log_elapsed_cycles <= 0.19411839:
+    if lag0_previous_angle_scaled <= 0.25:
+        if lag0_cos_heading_error <= 0.34168281:
+            return 40° clockwise
+        else:
+            return 45° clockwise
+    else:
+        return 35° clockwise
+else:
+    if lag0_sin_heading_change <= 0.11254974:
+        if lag0_log_forward_commands <= 0.90943965:
+            return 10° clockwise
+        else:
+            return 30° clockwise
+    else:
+        if lag0_blocked <= 0.5:
+            return 15° clockwise
+        else:
+            return 20° clockwise

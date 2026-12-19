@@ -1,0 +1,11 @@
+{
+  "repository": "Xu-Yanran/blind_wayfarer",
+  "commit": "ecd1764bcbc4888c280a1c62b4cf1b4c4bb1ab62",
+  "licence_found": false,
+  "files": {
+    "abstract_forest_simulation.py": "2903d4534a8a93d372b2f109b5d548007e5491407132d498c949989f92c088f6",
+    "forest_pledge.py": "b9865a7b9f685a1ef39f489e6e5ce199ee1774e69c50eff356c47f4585684eb4",
+    "levy_walk.py": "575dba53cc498d8a8858a74e7dc0a12442072298b9b3d9d8004559af336f1d35",
+    "maze_generator.py": "12df7aa879fe7b09dd52f42614b959392f416287e743cdc149384e5ada01ae48"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "protocol": "full-journey-evolution-v3-1",
+  "actions": [10,15,20,25,30,35,40,45,50],
+  "horizon": 8100,
+  "families": ["public_generator","isolated_trunks","clustered_trunks","narrow_passages","concave_pockets"],
+  "splits": {
+    "training": {"seed_offset": 2100000,"counts": [1000,250,250,250,250],"trials": 2},
+    "selection": {"seed_offset": 2200000,"counts": [250,63,63,62,62],"trials": 2},
+    "final": {"seed_offset": 2300000,"counts": [500,125,125,125,125],"trials": 4},
+    "legacy": {"seed_offset": 0,"counts": [500,0,0,0,0],"trials": 2},
+    "information_confirmation": {"seed_offset": 2400000,"counts": [500,125,125,125,125],"trials": 4}
+  },
+  "evolution": {
+    "seeds": [74103,74151,74211],
+    "population": 64,
+    "generations": 150,
+    "training_layouts_per_generation": [64,16,16,16,16],
+    "selection_interval": 10,
+    "selection_candidates": 8,
+    "hidden_size": 16,
+    "mutation_start": 0.18,
+    "mutation_end": 0.04,
+    "models": ["recurrent","stateless"]
+  },
+  "simple_search": {"population":32,"generations":100,"depth":3,"history":2},
+  "distillation": {"histories":[1,2,4,8],"depths":[1,2,3],"minimum_leaf":30,"event_limit":200000},
+  "information": {"population":32,"generations":50,"method":"backward elimination with independent retraining and masked warm starts","max_rounds":5},
+  "bootstrap_replicates": 5000,
+  "execution": {"worker_candidates":[20,24,28],"default_workers":20,"population_chunk":8},
+  "training_objective": "Preserve original escape and destination-line success; then minimize destination-budgeted control cycles. Path is secondary, not part of the efficiency fitness.",
+  "final_evaluation": "Always run after the fixed training and rule-extraction budget, irrespective of whether selection shows an improvement. Final outcomes never select or change policies.",
+  "information_trigger": "A selected complex policy has zero additional escape and destination failures and lower mean budgeted cycles overall, or within a prespecified family, while selected simple candidates do not; final evidence determines whether any retained reduced information is sufficient.",
+  "units": "Control cycles and raw path pixels. No claim of calibrated physical seconds.",
+  "primary_claims": "Two prespecified candidates: best learned policy and best simple rule. Report 95% intervals and 97.5% intervals for the two primary time claims. Require zero observed new escape and destination failures; no universal reliability guarantee. Forest and information analyses remain exploratory."
+}

@@ -1,0 +1,51 @@
+{
+  "feature": 5,
+  "name": "lag0_log_elapsed_cycles",
+  "threshold": 0.19411838799715042,
+  "left": {
+    "feature": 7,
+    "name": "lag0_previous_angle_scaled",
+    "threshold": 0.25,
+    "left": {
+      "feature": 1,
+      "name": "lag0_cos_heading_error",
+      "threshold": 0.3416828066110611,
+      "left": {
+        "angle": 40
+      },
+      "right": {
+        "angle": 45
+      }
+    },
+    "right": {
+      "angle": 35
+    }
+  },
+  "right": {
+    "feature": 2,
+    "name": "lag0_sin_heading_change",
+    "threshold": 0.11254973709583282,
+    "left": {
+      "feature": 4,
+      "name": "lag0_log_forward_commands",
+      "threshold": 0.9094396531581879,
+      "left": {
+        "angle": 10
+      },
+      "right": {
+        "angle": 30
+      }
+    },
+    "right": {
+      "feature": 6,
+      "name": "lag0_blocked",
+      "threshold": 0.5,
+      "left": {
+        "angle": 15
+      },
+      "right": {
+        "angle": 20
+      }
+    }
+  }
+}

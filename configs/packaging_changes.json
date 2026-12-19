@@ -1,0 +1,14 @@
+{
+  "removed_unused_staging_files": [],
+  "reconstructed_analyses": [
+    "reproduce_results.py",
+    "src/narrative_analysis.py",
+    "src/plot_diagnostics.py",
+    "src/earlier_search/reproduce.py"
+  ],
+  "original_workspace_modified": false,
+  "verification_replays": [
+    "src/replay_failures.py",
+    "src/verify_turn_decisions.py"
+  ]
+}

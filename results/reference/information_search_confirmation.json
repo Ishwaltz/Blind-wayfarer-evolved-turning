@@ -1,0 +1,1202 @@
+{
+  "triggered": true,
+  "target": "concave_pockets",
+  "results": [
+    {
+      "descriptor": {
+        "name": "info_confirmation_r1_drop_heading_run2_g050_c04",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r1_drop_heading_run2/g050_c04.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "progress",
+            "contact_stage",
+            "previous_action",
+            "turn_counter"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "progress",
+        "contact_stage",
+        "previous_action",
+        "turn_counter"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -35.895161290322584
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -35.895161290322584,
+        "mean_path_change": -41.58870967741935,
+        "non30_fraction": 0.8153354632587859,
+        "exploration_score": -35.895161290322584
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r1_drop_heading_run1_g040_c14",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_heading_run1/g040_c14.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "contact_stage",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r1_drop_heading_run2_g050_c04",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_heading_run2/g050_c04.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "contact_stage",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r1_drop_heading_run3_g050_c24",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_heading_run3/g050_c24.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "contact_stage",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r1_drop_progress_run1_g040_c07",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r1_drop_progress_run1/g040_c07.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "heading",
+            "contact_stage",
+            "previous_action",
+            "turn_counter"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "heading",
+        "contact_stage",
+        "previous_action",
+        "turn_counter"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -33.725806451612904
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -33.725806451612904,
+        "mean_path_change": -43.70967741935484,
+        "non30_fraction": 0.9841059602649007,
+        "exploration_score": -33.725806451612904
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r1_drop_progress_run1_g040_c07",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_progress_run1/g040_c07.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "heading",
+              "contact_stage",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r1_drop_progress_run2_g050_c03",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_progress_run2/g050_c03.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "heading",
+              "contact_stage",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r1_drop_progress_run3_g040_c19",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_progress_run3/g040_c19.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "heading",
+              "contact_stage",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r1_drop_contact_stage_run3_g001_c15",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r1_drop_contact_stage_run3/g001_c15.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "heading",
+            "progress",
+            "previous_action",
+            "turn_counter"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "heading",
+        "progress",
+        "previous_action",
+        "turn_counter"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -35.096774193548384
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -35.096774193548384,
+        "mean_path_change": -33.653225806451616,
+        "non30_fraction": 0.6863863150392017,
+        "exploration_score": -35.096774193548384
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r1_drop_contact_stage_run1_g010_c16",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_contact_stage_run1/g010_c16.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "heading",
+              "progress",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r1_drop_contact_stage_run2_g001_c11",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_contact_stage_run2/g001_c11.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "heading",
+              "progress",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r1_drop_contact_stage_run3_g001_c15",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_contact_stage_run3/g001_c15.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "heading",
+              "progress",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r1_drop_previous_action_run2_g040_c14",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r1_drop_previous_action_run2/g040_c14.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "heading",
+            "progress",
+            "contact_stage",
+            "turn_counter"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "heading",
+        "progress",
+        "contact_stage",
+        "turn_counter"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -34.96774193548387
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -34.96774193548387,
+        "mean_path_change": -42.67741935483871,
+        "non30_fraction": 0.9469941822882999,
+        "exploration_score": -34.96774193548387
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r1_drop_previous_action_run1_g050_c07",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_previous_action_run1/g050_c07.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "heading",
+              "progress",
+              "contact_stage",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r1_drop_previous_action_run2_g040_c14",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_previous_action_run2/g040_c14.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "heading",
+              "progress",
+              "contact_stage",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r1_drop_previous_action_run3_g040_c28",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_previous_action_run3/g040_c28.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "heading",
+              "progress",
+              "contact_stage",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r1_drop_turn_counter_run2_g040_c12",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r1_drop_turn_counter_run2/g040_c12.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "heading",
+            "progress",
+            "contact_stage",
+            "previous_action"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "heading",
+        "progress",
+        "contact_stage",
+        "previous_action"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -38.29838709677419
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -38.29838709677419,
+        "mean_path_change": -45.685483870967744,
+        "non30_fraction": 0.986159169550173,
+        "exploration_score": -38.29838709677419
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r1_drop_turn_counter_run1_g020_c31",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_turn_counter_run1/g020_c31.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "heading",
+              "progress",
+              "contact_stage",
+              "previous_action"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r1_drop_turn_counter_run2_g040_c12",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_turn_counter_run2/g040_c12.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "heading",
+              "progress",
+              "contact_stage",
+              "previous_action"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r1_drop_turn_counter_run3_g040_c26",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r1_drop_turn_counter_run3/g040_c26.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "heading",
+              "progress",
+              "contact_stage",
+              "previous_action"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r2_drop_progress_run3_g010_c18",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r2_drop_progress_run3/g010_c18.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "contact_stage",
+            "previous_action",
+            "turn_counter"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "contact_stage",
+        "previous_action",
+        "turn_counter"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -35.21774193548387
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -35.21774193548387,
+        "mean_path_change": -43.056451612903224,
+        "non30_fraction": 0.7344155844155844,
+        "exploration_score": -35.21774193548387
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r2_drop_progress_run1_g030_c02",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r2_drop_progress_run1/g030_c02.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "contact_stage",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r2_drop_progress_run2_g030_c04",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r2_drop_progress_run2/g030_c04.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "contact_stage",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r2_drop_progress_run3_g010_c18",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r2_drop_progress_run3/g010_c18.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "contact_stage",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r2_drop_contact_stage_run1_g040_c02",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r2_drop_contact_stage_run1/g040_c02.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "progress",
+            "previous_action",
+            "turn_counter"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "progress",
+        "previous_action",
+        "turn_counter"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -37.16129032258065
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -37.16129032258065,
+        "mean_path_change": -35.95161290322581,
+        "non30_fraction": 0.9376790830945558,
+        "exploration_score": -37.16129032258065
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r2_drop_contact_stage_run1_g040_c02",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r2_drop_contact_stage_run1/g040_c02.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r2_drop_contact_stage_run2_g020_c07",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r2_drop_contact_stage_run2/g020_c07.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r2_drop_contact_stage_run3_g030_c30",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r2_drop_contact_stage_run3/g030_c30.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r2_drop_previous_action_run3_g001_c25",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r2_drop_previous_action_run3/g001_c25.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "progress",
+            "contact_stage",
+            "turn_counter"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "progress",
+        "contact_stage",
+        "turn_counter"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -35.45967741935484
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -35.45967741935484,
+        "mean_path_change": -38.67741935483871,
+        "non30_fraction": 0.839344262295082,
+        "exploration_score": -35.45967741935484
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r2_drop_previous_action_run1_g050_c03",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r2_drop_previous_action_run1/g050_c03.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "contact_stage",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r2_drop_previous_action_run2_g050_c04",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r2_drop_previous_action_run2/g050_c04.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "contact_stage",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r2_drop_previous_action_run3_g001_c25",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r2_drop_previous_action_run3/g001_c25.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "contact_stage",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r2_drop_turn_counter_run2_g030_c09",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r2_drop_turn_counter_run2/g030_c09.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "progress",
+            "contact_stage",
+            "previous_action"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "progress",
+        "contact_stage",
+        "previous_action"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -35.185483870967744
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -35.185483870967744,
+        "mean_path_change": -47.064516129032256,
+        "non30_fraction": 0.8200371057513914,
+        "exploration_score": -35.185483870967744
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r2_drop_turn_counter_run1_g020_c04",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r2_drop_turn_counter_run1/g020_c04.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "contact_stage",
+              "previous_action"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r2_drop_turn_counter_run2_g030_c09",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r2_drop_turn_counter_run2/g030_c09.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "contact_stage",
+              "previous_action"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r2_drop_turn_counter_run3_g020_c02",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r2_drop_turn_counter_run3/g020_c02.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "contact_stage",
+              "previous_action"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r3_drop_progress_run3_g010_c04",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r3_drop_progress_run3/g010_c04.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "previous_action",
+            "turn_counter"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "previous_action",
+        "turn_counter"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -38.024193548387096
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -38.024193548387096,
+        "mean_path_change": -46.82258064516129,
+        "non30_fraction": 0.814587593728698,
+        "exploration_score": -38.024193548387096
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r3_drop_progress_run1_g020_c02",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r3_drop_progress_run1/g020_c02.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r3_drop_progress_run2_g010_c04",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r3_drop_progress_run2/g010_c04.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r3_drop_progress_run3_g010_c04",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r3_drop_progress_run3/g010_c04.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "previous_action",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r3_drop_previous_action_run2_g001_c25",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r3_drop_previous_action_run2/g001_c25.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "progress",
+            "turn_counter"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "progress",
+        "turn_counter"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -36.016129032258064
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -36.016129032258064,
+        "mean_path_change": -35.17741935483871,
+        "non30_fraction": 0.984452296819788,
+        "exploration_score": -36.016129032258064
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r3_drop_previous_action_run1_g040_c23",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r3_drop_previous_action_run1/g040_c23.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r3_drop_previous_action_run2_g001_c25",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r3_drop_previous_action_run2/g001_c25.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r3_drop_previous_action_run3_g010_c18",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r3_drop_previous_action_run3/g010_c18.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r3_drop_turn_counter_run3_g050_c31",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r3_drop_turn_counter_run3/g050_c31.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "progress",
+            "previous_action"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "progress",
+        "previous_action"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -36.556451612903224
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -36.556451612903224,
+        "mean_path_change": -45.185483870967744,
+        "non30_fraction": 0.3289299867899604,
+        "exploration_score": -36.556451612903224
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r3_drop_turn_counter_run1_g010_c14",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r3_drop_turn_counter_run1/g010_c14.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "previous_action"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r3_drop_turn_counter_run2_g050_c11",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r3_drop_turn_counter_run2/g050_c11.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "previous_action"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r3_drop_turn_counter_run3_g050_c31",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r3_drop_turn_counter_run3/g050_c31.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "progress",
+              "previous_action"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r4_drop_previous_action_run1_g050_c15",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r4_drop_previous_action_run1/g050_c15.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "turn_counter"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "turn_counter"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -36.153225806451616
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -36.153225806451616,
+        "mean_path_change": -43.58064516129032,
+        "non30_fraction": 0.985655737704918,
+        "exploration_score": -36.153225806451616
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r4_drop_previous_action_run1_g050_c15",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r4_drop_previous_action_run1/g050_c15.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r4_drop_previous_action_run2_g010_c08",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r4_drop_previous_action_run2/g010_c08.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r4_drop_previous_action_run3_g040_c22",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r4_drop_previous_action_run3/g040_c22.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "turn_counter"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    },
+    {
+      "descriptor": {
+        "name": "info_confirmation_r4_drop_turn_counter_run2_g050_c26",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r4_drop_turn_counter_run2/g050_c26.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "previous_action"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      "groups": [
+        "previous_action"
+      ],
+      "score": {
+        "rank": [
+          0,
+          0,
+          0,
+          -38.403225806451616
+        ],
+        "new_escape": 0,
+        "new_destination": 0,
+        "destination_failures": 0,
+        "mean_destination_budgeted_cycle_change": -38.403225806451616,
+        "mean_path_change": -50.274193548387096,
+        "non30_fraction": 1.0,
+        "exploration_score": -38.403225806451616
+      },
+      "runs": [
+        {
+          "name": "info_confirmation_r4_drop_turn_counter_run1_g030_c01",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r4_drop_turn_counter_run1/g030_c01.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "previous_action"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r4_drop_turn_counter_run2_g050_c26",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r4_drop_turn_counter_run2/g050_c26.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "previous_action"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        },
+        {
+          "name": "info_confirmation_r4_drop_turn_counter_run3_g010_c03",
+          "kind": "genome",
+          "file": "results/reference/training/info_confirmation_r4_drop_turn_counter_run3/g010_c03.npy",
+          "spec": {
+            "kind": "recurrent",
+            "groups": [
+              "previous_action"
+            ],
+            "objective_family": "concave_pockets"
+          }
+        }
+      ],
+      "target": "concave_pockets"
+    }
+  ],
+  "selected": {
+    "descriptor": {
+      "name": "info_confirmation_r4_drop_turn_counter_run2_g050_c26",
+      "kind": "genome",
+      "file": "results/reference/training/info_confirmation_r4_drop_turn_counter_run2/g050_c26.npy",
+      "spec": {
+        "kind": "recurrent",
+        "groups": [
+          "previous_action"
+        ],
+        "objective_family": "concave_pockets"
+      }
+    },
+    "groups": [
+      "previous_action"
+    ],
+    "score": {
+      "rank": [
+        0,
+        0,
+        0,
+        -38.403225806451616
+      ],
+      "new_escape": 0,
+      "new_destination": 0,
+      "destination_failures": 0,
+      "mean_destination_budgeted_cycle_change": -38.403225806451616,
+      "mean_path_change": -50.274193548387096,
+      "non30_fraction": 1.0,
+      "exploration_score": -38.403225806451616
+    },
+    "runs": [
+      {
+        "name": "info_confirmation_r4_drop_turn_counter_run1_g030_c01",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r4_drop_turn_counter_run1/g030_c01.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "previous_action"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      {
+        "name": "info_confirmation_r4_drop_turn_counter_run2_g050_c26",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r4_drop_turn_counter_run2/g050_c26.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "previous_action"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      },
+      {
+        "name": "info_confirmation_r4_drop_turn_counter_run3_g010_c03",
+        "kind": "genome",
+        "file": "results/reference/training/info_confirmation_r4_drop_turn_counter_run3/g010_c03.npy",
+        "spec": {
+          "kind": "recurrent",
+          "groups": [
+            "previous_action"
+          ],
+          "objective_family": "concave_pockets"
+        }
+      }
+    ],
+    "target": "concave_pockets"
+  },
+  "interpretation": "Smallest retained subset on this backward-elimination path and finite training budget; not a theoretical minimum. Final testing has not yet occurred."
+}

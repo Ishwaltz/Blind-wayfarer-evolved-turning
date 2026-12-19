@@ -1,0 +1,20 @@
+{
+  "final": {
+    "baseline_successes": 1994,
+    "policy_successes": 1992,
+    "mean_cycle_change": 2.308734939759036,
+    "cycle_change_layout_clustered_95_interval": [
+      -3.409829488465396,
+      8.113352557673018
+    ]
+  },
+  "distillation": {
+    "baseline_successes": 1994,
+    "policy_successes": 1991,
+    "mean_cycle_change": -7.3525866398794575,
+    "cycle_change_layout_clustered_95_interval": [
+      -19.843373493975903,
+      5.0919804216867375
+    ]
+  }
+}

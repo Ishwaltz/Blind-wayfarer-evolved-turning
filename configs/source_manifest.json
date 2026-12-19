@@ -1,0 +1,1640 @@
+[
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/engine.py",
+    "source_sha256": "c99d67cf87cad20f6130e0b88e37334571bffa882f3d5ab61849a689cc53ce74",
+    "destination": "src/engine.py",
+    "destination_sha256": "d76169fcf327be38f72327e1250315643aaadf6acccafa8176c8b4cde72fb448",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/evaluation.py",
+    "source_sha256": "6eef98c1991c620df8491efce08dea2c7058e24fcb16740d00bc325f490fb49b",
+    "destination": "src/evaluation.py",
+    "destination_sha256": "23ed59efe8d152e90d34e34b857bdbc2fa497106284603e14fe826ad8910b4ad",
+    "transformation": "Portability edits and removal of unused reporting/legacy code; controller arithmetic and ordering preserved. Replays documented in REPRODUCIBILITY.md."
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/policies.py",
+    "source_sha256": "cfd35fc536aa778d760f43581c8d603a7fdf4e15e338153ca6f1903c0b2d7446",
+    "destination": "src/policies.py",
+    "destination_sha256": "cfd35fc536aa778d760f43581c8d603a7fdf4e15e338153ca6f1903c0b2d7446",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/run_full.py",
+    "source_sha256": "949e5c6924f4db6eb39f86f4361803d9862a4517474216f521c07d5bbc797ff5",
+    "destination": "src/run_full.py",
+    "destination_sha256": "7bb0eaed8d77d8ac9f34f5978426788f40a51fa96866b54169363bd687e9b528",
+    "transformation": "Portability edits and removal of unused reporting/legacy code; controller arithmetic and ordering preserved. Replays documented in REPRODUCIBILITY.md."
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/diagnostics.py",
+    "source_sha256": "283dccd1d9c1b1abd9757e9c662272d3ed8f235eae100a528cd90be74ac401c3",
+    "destination": "src/diagnostics.py",
+    "destination_sha256": "283dccd1d9c1b1abd9757e9c662272d3ed8f235eae100a528cd90be74ac401c3",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/report.py",
+    "source_sha256": "565e0af658f6ffade6d56aac37a8f9b0cb4557cee4e9036caea8c3207dba16e2",
+    "destination": "src/report.py",
+    "destination_sha256": "565e0af658f6ffade6d56aac37a8f9b0cb4557cee4e9036caea8c3207dba16e2",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/standalone_rule_template.py",
+    "source_sha256": "659843073b5f8a2964b0dc624d83a54204953ef462b676d2db06eae677b0a1dd",
+    "destination": "src/standalone_rule_template.py",
+    "destination_sha256": "659843073b5f8a2964b0dc624d83a54204953ef462b676d2db06eae677b0a1dd",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/vendor/maze_generator.py",
+    "source_sha256": "12df7aa879fe7b09dd52f42614b959392f416287e743cdc149384e5ada01ae48",
+    "destination": "src/vendor/maze_generator.py",
+    "destination_sha256": "e56419b6de0922393d36f3638153ebdf819fcd02ffe561d81a72d3df305ef2be",
+    "transformation": "Portability edits and removal of unused reporting/legacy code; controller arithmetic and ordering preserved. Replays documented in REPRODUCIBILITY.md."
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/vendor/controllers.py",
+    "source_sha256": "d335f7e2a416e97daae76ebc3fb671b5ebcb36d2040a670f36b732558c141706",
+    "destination": "src/vendor/controllers.py",
+    "destination_sha256": "e4ab7d04ee4225cf88728d7a54878366c302a5c4b71c6ac85d8aacf8e7c96fc3",
+    "transformation": "Portability edits and removal of unused reporting/legacy code; controller arithmetic and ordering preserved. Replays documented in REPRODUCIBILITY.md."
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/vendor/simulator_core.py",
+    "source_sha256": "4c12b32d4587836b5d240e1130fdc9237dab03cf5780ea0fcf3ae63ff169910a",
+    "destination": "src/vendor/simulator_core.py",
+    "destination_sha256": "4c12b32d4587836b5d240e1130fdc9237dab03cf5780ea0fcf3ae63ff169910a",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/config.json",
+    "source_sha256": "45877c0b59791156b1d1a1e4b53f36f983128900eda5b59f3a08df92cec3b4a2",
+    "destination": "configs/experiment.json",
+    "destination_sha256": "45877c0b59791156b1d1a1e4b53f36f983128900eda5b59f3a08df92cec3b4a2",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/requirements.txt",
+    "source_sha256": "3c2304f7ae35cf5170f65dc767545a1a0f0ce7ad7e824f9620087cb57a5663ba",
+    "destination": "requirements.txt",
+    "destination_sha256": "3c2304f7ae35cf5170f65dc767545a1a0f0ce7ad7e824f9620087cb57a5663ba",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/tests/test_full.py",
+    "source_sha256": "cea19e223bb04779883da3b2211909226de2896136d720648a10a8c61d7c4509",
+    "destination": "tests/test_full.py",
+    "destination_sha256": "5e7528e97468c5524ed6ae4afda98bf556d4c66f94fb50bdbeca6ff7c10d3b83",
+    "transformation": "Portability edits and removal of unused reporting/legacy code; controller arithmetic and ordering preserved. Replays documented in REPRODUCIBILITY.md."
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/frozen_candidates.json",
+    "source_sha256": "03d521b98d0275300fda90f18b123c571ca3f3298e393e4ff72d871645561a5a",
+    "destination": "results/reference/frozen_candidates.json",
+    "destination_sha256": "a5be045457a54b6bc2383baf3a56ebeffd01eaff3da1c844f3270bfc8da7e0cc",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/information_confirmation_frozen.json",
+    "source_sha256": "9f88762bb33833b8e7932f116ecb07154d8040eafc041568a833fc739f4f1fd2",
+    "destination": "results/reference/information_confirmation_frozen.json",
+    "destination_sha256": "9e77feb30aed967dda912e8d3fe1090bab3f4354ffce87af9df4257b4514326c",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/information_search_confirmation.json",
+    "source_sha256": "35fb6fd04bfd65fb1eb3be1894cbfde5fd655441b2d4eee3ad762f7ff1ed5e00",
+    "destination": "results/reference/information_search_confirmation.json",
+    "destination_sha256": "f69549d245f0fcb49e02dccdbdd3ed65791520b3c8477bdf9ce0c491281f3def",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_summary.json",
+    "source_sha256": "a37ef84120934a309a9e0ca7265b8d85d5c271fe7e929367fa73929e10600da4",
+    "destination": "results/reference/final_summary.json",
+    "destination_sha256": "c27ac7b1d3a91cabbc2b6adbca59c5cb4dbb79c59457e29494d9ae35e6955913",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/baseline_equivalence.json",
+    "source_sha256": "5bab3bf8cc6b3cf9f9ded0cd875dd2168dbda646d5b4da7daa92081bc34b595a",
+    "destination": "results/reference/baseline_equivalence.json",
+    "destination_sha256": "5bab3bf8cc6b3cf9f9ded0cd875dd2168dbda646d5b4da7daa92081bc34b595a",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/worker_benchmark.json",
+    "source_sha256": "91a56f872a15cd230edef40c9d4d10299007067f322f32ce04e4b344e244219c",
+    "destination": "results/reference/worker_benchmark.json",
+    "destination_sha256": "91a56f872a15cd230edef40c9d4d10299007067f322f32ce04e4b344e244219c",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/distillation/distilled_h1_d3_balanced.pkl",
+    "source_sha256": "c0494282d9284905718f4e4dd0f74690a7f6f91f48b85fe133ec0061b37d8045",
+    "destination": "results/reference/distillation/distilled_h1_d3_balanced.pkl",
+    "destination_sha256": "c0494282d9284905718f4e4dd0f74690a7f6f91f48b85fe133ec0061b37d8045",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_contact_stage_run1/g010_c16.npy",
+    "source_sha256": "a1594dc7bedba23391ef29e5a69b29045532d4dca80eba71460ed37a86b07729",
+    "destination": "results/reference/training/info_confirmation_r1_drop_contact_stage_run1/g010_c16.npy",
+    "destination_sha256": "a1594dc7bedba23391ef29e5a69b29045532d4dca80eba71460ed37a86b07729",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_contact_stage_run2/g001_c11.npy",
+    "source_sha256": "09ef903aa4da551379bd11df338344a99bbb756cbadcf2584b8a6dd40870425a",
+    "destination": "results/reference/training/info_confirmation_r1_drop_contact_stage_run2/g001_c11.npy",
+    "destination_sha256": "09ef903aa4da551379bd11df338344a99bbb756cbadcf2584b8a6dd40870425a",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_contact_stage_run3/g001_c15.npy",
+    "source_sha256": "75fd80dfe15369904cc3dd6519a008efe083f372cdb2af29c415de18e1fd6e35",
+    "destination": "results/reference/training/info_confirmation_r1_drop_contact_stage_run3/g001_c15.npy",
+    "destination_sha256": "75fd80dfe15369904cc3dd6519a008efe083f372cdb2af29c415de18e1fd6e35",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_heading_run1/g040_c14.npy",
+    "source_sha256": "bc20d24ec3bee33b635a08b3905e545615f063762feb538f4319617803de86de",
+    "destination": "results/reference/training/info_confirmation_r1_drop_heading_run1/g040_c14.npy",
+    "destination_sha256": "bc20d24ec3bee33b635a08b3905e545615f063762feb538f4319617803de86de",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_heading_run2/g050_c04.npy",
+    "source_sha256": "595797ff9dda2a6a3a1eb4e2e2338da964fbaa444786dfc8f1b494e877b39604",
+    "destination": "results/reference/training/info_confirmation_r1_drop_heading_run2/g050_c04.npy",
+    "destination_sha256": "595797ff9dda2a6a3a1eb4e2e2338da964fbaa444786dfc8f1b494e877b39604",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_heading_run3/g050_c24.npy",
+    "source_sha256": "a113b5e5e244f7f15a02031532be90c600f84f33f7d47630f076a243dfb1e82b",
+    "destination": "results/reference/training/info_confirmation_r1_drop_heading_run3/g050_c24.npy",
+    "destination_sha256": "a113b5e5e244f7f15a02031532be90c600f84f33f7d47630f076a243dfb1e82b",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_previous_action_run1/g050_c07.npy",
+    "source_sha256": "ea042a92c3c88d1e5f10fa7cfcfb5e23d07478b03ddf4b3ed76aae80434d1603",
+    "destination": "results/reference/training/info_confirmation_r1_drop_previous_action_run1/g050_c07.npy",
+    "destination_sha256": "ea042a92c3c88d1e5f10fa7cfcfb5e23d07478b03ddf4b3ed76aae80434d1603",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_previous_action_run2/g040_c14.npy",
+    "source_sha256": "cad88bca7f98e6e047499690bfb57179a2144e81ad96a7b564bdfb9ba7e3deb4",
+    "destination": "results/reference/training/info_confirmation_r1_drop_previous_action_run2/g040_c14.npy",
+    "destination_sha256": "cad88bca7f98e6e047499690bfb57179a2144e81ad96a7b564bdfb9ba7e3deb4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_previous_action_run3/g040_c28.npy",
+    "source_sha256": "21c56fa87049cf5b6dd346d081639766e1d3e663fe35b0c93e7ce7e7d97b002c",
+    "destination": "results/reference/training/info_confirmation_r1_drop_previous_action_run3/g040_c28.npy",
+    "destination_sha256": "21c56fa87049cf5b6dd346d081639766e1d3e663fe35b0c93e7ce7e7d97b002c",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_progress_run1/g040_c07.npy",
+    "source_sha256": "aa659bac866cb17b409623f19245220dc9d37dba28f294d20bfeb0c4e2a412f6",
+    "destination": "results/reference/training/info_confirmation_r1_drop_progress_run1/g040_c07.npy",
+    "destination_sha256": "aa659bac866cb17b409623f19245220dc9d37dba28f294d20bfeb0c4e2a412f6",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_progress_run2/g050_c03.npy",
+    "source_sha256": "5d65ffa90dabf5a769be7f3b0c0ffe80a97676c03fabe56b3b6b49e4d88b8b55",
+    "destination": "results/reference/training/info_confirmation_r1_drop_progress_run2/g050_c03.npy",
+    "destination_sha256": "5d65ffa90dabf5a769be7f3b0c0ffe80a97676c03fabe56b3b6b49e4d88b8b55",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_progress_run3/g040_c19.npy",
+    "source_sha256": "88ab89605c1c655969cb0f61a13dc36702309fdf30a6906ac74b1755c1e3763a",
+    "destination": "results/reference/training/info_confirmation_r1_drop_progress_run3/g040_c19.npy",
+    "destination_sha256": "88ab89605c1c655969cb0f61a13dc36702309fdf30a6906ac74b1755c1e3763a",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_turn_counter_run1/g020_c31.npy",
+    "source_sha256": "560a903a7ff291a1059e3179d4464270288f66fbedc5e32a250176d6db0a21cb",
+    "destination": "results/reference/training/info_confirmation_r1_drop_turn_counter_run1/g020_c31.npy",
+    "destination_sha256": "560a903a7ff291a1059e3179d4464270288f66fbedc5e32a250176d6db0a21cb",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_turn_counter_run2/g040_c12.npy",
+    "source_sha256": "c249bddc1972b3fe31bf70facdc50be1281897af84f1612b4f279e691842bbdd",
+    "destination": "results/reference/training/info_confirmation_r1_drop_turn_counter_run2/g040_c12.npy",
+    "destination_sha256": "c249bddc1972b3fe31bf70facdc50be1281897af84f1612b4f279e691842bbdd",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r1_drop_turn_counter_run3/g040_c26.npy",
+    "source_sha256": "cc92f8d056bdb306362302db623b622cd59d9c4c3d6a79261e586748d1017684",
+    "destination": "results/reference/training/info_confirmation_r1_drop_turn_counter_run3/g040_c26.npy",
+    "destination_sha256": "cc92f8d056bdb306362302db623b622cd59d9c4c3d6a79261e586748d1017684",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r2_drop_contact_stage_run1/g040_c02.npy",
+    "source_sha256": "f2ab2f1a3b9882a941abb11f1a1f202c7f3cfe9a2a6dfa353063f30553f48d66",
+    "destination": "results/reference/training/info_confirmation_r2_drop_contact_stage_run1/g040_c02.npy",
+    "destination_sha256": "f2ab2f1a3b9882a941abb11f1a1f202c7f3cfe9a2a6dfa353063f30553f48d66",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r2_drop_contact_stage_run2/g020_c07.npy",
+    "source_sha256": "e8ba0238ebce1c1934a80695da44d713f9ccefc55c36a8db6384002f98b53292",
+    "destination": "results/reference/training/info_confirmation_r2_drop_contact_stage_run2/g020_c07.npy",
+    "destination_sha256": "e8ba0238ebce1c1934a80695da44d713f9ccefc55c36a8db6384002f98b53292",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r2_drop_contact_stage_run3/g030_c30.npy",
+    "source_sha256": "4c0a4d4bd565301a187cd4d3382f89cb7ffa08f930b9b3eccbe367930813b475",
+    "destination": "results/reference/training/info_confirmation_r2_drop_contact_stage_run3/g030_c30.npy",
+    "destination_sha256": "4c0a4d4bd565301a187cd4d3382f89cb7ffa08f930b9b3eccbe367930813b475",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r2_drop_previous_action_run1/g050_c03.npy",
+    "source_sha256": "20c35c000cc326cb4deb1ae3d575588e494c2e5e6bc7447b3a64671d9071ff91",
+    "destination": "results/reference/training/info_confirmation_r2_drop_previous_action_run1/g050_c03.npy",
+    "destination_sha256": "20c35c000cc326cb4deb1ae3d575588e494c2e5e6bc7447b3a64671d9071ff91",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r2_drop_previous_action_run2/g050_c04.npy",
+    "source_sha256": "a770702ee8850946b2315d4372f507bddfb8ee0a1de47f36b18e0da01bae09b2",
+    "destination": "results/reference/training/info_confirmation_r2_drop_previous_action_run2/g050_c04.npy",
+    "destination_sha256": "a770702ee8850946b2315d4372f507bddfb8ee0a1de47f36b18e0da01bae09b2",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r2_drop_previous_action_run3/g001_c25.npy",
+    "source_sha256": "790b332deea167bdb2be6149c30cd5e1c1d87909ea2d17153a5297dfbc1b6be1",
+    "destination": "results/reference/training/info_confirmation_r2_drop_previous_action_run3/g001_c25.npy",
+    "destination_sha256": "790b332deea167bdb2be6149c30cd5e1c1d87909ea2d17153a5297dfbc1b6be1",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r2_drop_progress_run1/g030_c02.npy",
+    "source_sha256": "3604f07ea14ac55c47ebf3d68835eb20e0307cc934e1c2c8b7fd8ed5962ee629",
+    "destination": "results/reference/training/info_confirmation_r2_drop_progress_run1/g030_c02.npy",
+    "destination_sha256": "3604f07ea14ac55c47ebf3d68835eb20e0307cc934e1c2c8b7fd8ed5962ee629",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r2_drop_progress_run2/g030_c04.npy",
+    "source_sha256": "9d3023f555f64d2fe1d4e4b046deda1556d63a5fc27e3244fd73e31bd2086eca",
+    "destination": "results/reference/training/info_confirmation_r2_drop_progress_run2/g030_c04.npy",
+    "destination_sha256": "9d3023f555f64d2fe1d4e4b046deda1556d63a5fc27e3244fd73e31bd2086eca",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r2_drop_progress_run3/g010_c18.npy",
+    "source_sha256": "5a848d6ca302c38ed7d9a438799e2a05a3de993a6daf9c7c74e86b04d635d690",
+    "destination": "results/reference/training/info_confirmation_r2_drop_progress_run3/g010_c18.npy",
+    "destination_sha256": "5a848d6ca302c38ed7d9a438799e2a05a3de993a6daf9c7c74e86b04d635d690",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r2_drop_turn_counter_run1/g020_c04.npy",
+    "source_sha256": "57d94916ed2a2118ee4209ad41c339bdc930c095af4969dc20cfa269c31a0f42",
+    "destination": "results/reference/training/info_confirmation_r2_drop_turn_counter_run1/g020_c04.npy",
+    "destination_sha256": "57d94916ed2a2118ee4209ad41c339bdc930c095af4969dc20cfa269c31a0f42",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r2_drop_turn_counter_run2/g030_c09.npy",
+    "source_sha256": "3f6a5daf4e68449c41f9d292960cc47be8835ccfac26dcdbbafbd71c19c85fdd",
+    "destination": "results/reference/training/info_confirmation_r2_drop_turn_counter_run2/g030_c09.npy",
+    "destination_sha256": "3f6a5daf4e68449c41f9d292960cc47be8835ccfac26dcdbbafbd71c19c85fdd",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r2_drop_turn_counter_run3/g020_c02.npy",
+    "source_sha256": "2c1e9d37023c286860ed7299eac8c4d3e1247351e8a605256c429086e7910be3",
+    "destination": "results/reference/training/info_confirmation_r2_drop_turn_counter_run3/g020_c02.npy",
+    "destination_sha256": "2c1e9d37023c286860ed7299eac8c4d3e1247351e8a605256c429086e7910be3",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r3_drop_previous_action_run1/g040_c23.npy",
+    "source_sha256": "83225fc361776a552989e4a8a9d8f654e9c0fcd98661c2c76f9affd5df38c3c0",
+    "destination": "results/reference/training/info_confirmation_r3_drop_previous_action_run1/g040_c23.npy",
+    "destination_sha256": "83225fc361776a552989e4a8a9d8f654e9c0fcd98661c2c76f9affd5df38c3c0",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r3_drop_previous_action_run2/g001_c25.npy",
+    "source_sha256": "ae9b5feccc87d6d4ac6a4d66c5779a35af3e778fc5909885dec2b10c828cceae",
+    "destination": "results/reference/training/info_confirmation_r3_drop_previous_action_run2/g001_c25.npy",
+    "destination_sha256": "ae9b5feccc87d6d4ac6a4d66c5779a35af3e778fc5909885dec2b10c828cceae",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r3_drop_previous_action_run3/g010_c18.npy",
+    "source_sha256": "d99d2e12c6e8d69994e5f15f618ad61c432a4d31645123d63d89850e4abd6b62",
+    "destination": "results/reference/training/info_confirmation_r3_drop_previous_action_run3/g010_c18.npy",
+    "destination_sha256": "d99d2e12c6e8d69994e5f15f618ad61c432a4d31645123d63d89850e4abd6b62",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r3_drop_progress_run1/g020_c02.npy",
+    "source_sha256": "c15b2b026ec25f9e326294d5a6f717014b47f0b4666b6e3b0600a25cc2a51e12",
+    "destination": "results/reference/training/info_confirmation_r3_drop_progress_run1/g020_c02.npy",
+    "destination_sha256": "c15b2b026ec25f9e326294d5a6f717014b47f0b4666b6e3b0600a25cc2a51e12",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r3_drop_progress_run2/g010_c04.npy",
+    "source_sha256": "c4a3ee15dfc766523e2c184af9204963e710ace1c9b25415bd64daa959ca227f",
+    "destination": "results/reference/training/info_confirmation_r3_drop_progress_run2/g010_c04.npy",
+    "destination_sha256": "c4a3ee15dfc766523e2c184af9204963e710ace1c9b25415bd64daa959ca227f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r3_drop_progress_run3/g010_c04.npy",
+    "source_sha256": "4ca1a07e5ad30bc7ac1c127545d6f7146c61854341a8f8e9c693986f7a2cf710",
+    "destination": "results/reference/training/info_confirmation_r3_drop_progress_run3/g010_c04.npy",
+    "destination_sha256": "4ca1a07e5ad30bc7ac1c127545d6f7146c61854341a8f8e9c693986f7a2cf710",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r3_drop_turn_counter_run1/g010_c14.npy",
+    "source_sha256": "ba25dbc37274bb1c37b1563743e6c3bebd84518a419e340f592cf9ead6df6ce5",
+    "destination": "results/reference/training/info_confirmation_r3_drop_turn_counter_run1/g010_c14.npy",
+    "destination_sha256": "ba25dbc37274bb1c37b1563743e6c3bebd84518a419e340f592cf9ead6df6ce5",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r3_drop_turn_counter_run2/g050_c11.npy",
+    "source_sha256": "89207e46812fd72a1f79b5deb6ba506a67f4e9d683cb05a933fc8fecb33c7fd8",
+    "destination": "results/reference/training/info_confirmation_r3_drop_turn_counter_run2/g050_c11.npy",
+    "destination_sha256": "89207e46812fd72a1f79b5deb6ba506a67f4e9d683cb05a933fc8fecb33c7fd8",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r3_drop_turn_counter_run3/g050_c31.npy",
+    "source_sha256": "a7eb123a798b7217862840ff79412eb7287a026072a1c657bc3ea7de275484b2",
+    "destination": "results/reference/training/info_confirmation_r3_drop_turn_counter_run3/g050_c31.npy",
+    "destination_sha256": "a7eb123a798b7217862840ff79412eb7287a026072a1c657bc3ea7de275484b2",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r4_drop_previous_action_run1/g050_c15.npy",
+    "source_sha256": "f51ec06d37483f3b88c68640d96b344b68262456a84a26b68602fe597d9b77a9",
+    "destination": "results/reference/training/info_confirmation_r4_drop_previous_action_run1/g050_c15.npy",
+    "destination_sha256": "f51ec06d37483f3b88c68640d96b344b68262456a84a26b68602fe597d9b77a9",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r4_drop_previous_action_run2/g010_c08.npy",
+    "source_sha256": "3d1a32bf5be2d73c2dea33989e5f64bc5867c2095929f33a76c3f7e8f3734de4",
+    "destination": "results/reference/training/info_confirmation_r4_drop_previous_action_run2/g010_c08.npy",
+    "destination_sha256": "3d1a32bf5be2d73c2dea33989e5f64bc5867c2095929f33a76c3f7e8f3734de4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r4_drop_previous_action_run3/g040_c22.npy",
+    "source_sha256": "f56756a8bb28781875bcb429c0cfdbc9906ff7b167bd3f6ff74dadf83ffe2c90",
+    "destination": "results/reference/training/info_confirmation_r4_drop_previous_action_run3/g040_c22.npy",
+    "destination_sha256": "f56756a8bb28781875bcb429c0cfdbc9906ff7b167bd3f6ff74dadf83ffe2c90",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r4_drop_turn_counter_run1/g030_c01.npy",
+    "source_sha256": "417d7168ac2a47dd9f146e390ff3e06f8096dfe84819742ff78af6ff831020be",
+    "destination": "results/reference/training/info_confirmation_r4_drop_turn_counter_run1/g030_c01.npy",
+    "destination_sha256": "417d7168ac2a47dd9f146e390ff3e06f8096dfe84819742ff78af6ff831020be",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r4_drop_turn_counter_run2/g050_c26.npy",
+    "source_sha256": "6b11a2d744317efcac6dbdd661ca9792cc1fa3652d92e0838774fc72795338f3",
+    "destination": "results/reference/training/info_confirmation_r4_drop_turn_counter_run2/g050_c26.npy",
+    "destination_sha256": "6b11a2d744317efcac6dbdd661ca9792cc1fa3652d92e0838774fc72795338f3",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/info_confirmation_r4_drop_turn_counter_run3/g010_c03.npy",
+    "source_sha256": "dca792f181b5837dbab74da8f1d4dcec385c12a7fd2488b8bedcb5c331e513e9",
+    "destination": "results/reference/training/info_confirmation_r4_drop_turn_counter_run3/g010_c03.npy",
+    "destination_sha256": "dca792f181b5837dbab74da8f1d4dcec385c12a7fd2488b8bedcb5c331e513e9",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/recurrent_run1/g130_c45.npy",
+    "source_sha256": "55056c6aa7319c33739220cdcb7971859d2097493874dcd143c4d69510f16b40",
+    "destination": "results/reference/training/recurrent_run1/g130_c45.npy",
+    "destination_sha256": "55056c6aa7319c33739220cdcb7971859d2097493874dcd143c4d69510f16b40",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/recurrent_run2/g140_c41.npy",
+    "source_sha256": "63957db080b1dd3757a5a10838e900180caad00052d31c231155378cbe4c4957",
+    "destination": "results/reference/training/recurrent_run2/g140_c41.npy",
+    "destination_sha256": "63957db080b1dd3757a5a10838e900180caad00052d31c231155378cbe4c4957",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/recurrent_run3/g040_c15.npy",
+    "source_sha256": "64352e06e6cc656bb6bebd03ceff25a143ca3746bb4265da9b018501d906d28a",
+    "destination": "results/reference/training/recurrent_run3/g040_c15.npy",
+    "destination_sha256": "64352e06e6cc656bb6bebd03ceff25a143ca3746bb4265da9b018501d906d28a",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/simple_run1/g010_c19.npy",
+    "source_sha256": "700524d0ef2a9e118cec62305eb4959ae080b09ee79a9fb84f822fcd7ac36f87",
+    "destination": "results/reference/training/simple_run1/g010_c19.npy",
+    "destination_sha256": "700524d0ef2a9e118cec62305eb4959ae080b09ee79a9fb84f822fcd7ac36f87",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/simple_run2/g080_c29.npy",
+    "source_sha256": "730b0252071901acd0621178fa584cd4a9d98b1edd1bcd723d246c6b8c7dc059",
+    "destination": "results/reference/training/simple_run2/g080_c29.npy",
+    "destination_sha256": "730b0252071901acd0621178fa584cd4a9d98b1edd1bcd723d246c6b8c7dc059",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/simple_run3/g080_c27.npy",
+    "source_sha256": "44ae2ef8f506c5b71e50aed716ccdc54702cc982ce670e5dc10cc85cf5c896d1",
+    "destination": "results/reference/training/simple_run3/g080_c27.npy",
+    "destination_sha256": "44ae2ef8f506c5b71e50aed716ccdc54702cc982ce670e5dc10cc85cf5c896d1",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/stateless_run1/g140_c63.npy",
+    "source_sha256": "5aa272814f87a7e6445eb3b55661efea1a9fd9299db5255ffab8cb0b39100c7c",
+    "destination": "results/reference/training/stateless_run1/g140_c63.npy",
+    "destination_sha256": "5aa272814f87a7e6445eb3b55661efea1a9fd9299db5255ffab8cb0b39100c7c",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/stateless_run2/g090_c24.npy",
+    "source_sha256": "8bfa4ad4ed6525098e7f439b79ee07ceb5a7898a66245fdb8d9a037f61c4e49c",
+    "destination": "results/reference/training/stateless_run2/g090_c24.npy",
+    "destination_sha256": "8bfa4ad4ed6525098e7f439b79ee07ceb5a7898a66245fdb8d9a037f61c4e49c",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/training/stateless_run3/g001_c26.npy",
+    "source_sha256": "d870814aa245279e164a2a5fdd62405315e6b1e4cfc334c3dccf09537f195c82",
+    "destination": "results/reference/training/stateless_run3/g001_c26.npy",
+    "destination_sha256": "d870814aa245279e164a2a5fdd62405315e6b1e4cfc334c3dccf09537f195c82",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/simple_run3_g080_c27.json",
+    "source_sha256": "21aed0ad227348cf171a108918cec377bb3e944cb8a6f8bdba74c3fc2668b498",
+    "destination": "results/reference/episodes/final/simple_run3_g080_c27.json",
+    "destination_sha256": "21aed0ad227348cf171a108918cec377bb3e944cb8a6f8bdba74c3fc2668b498",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/fixed15.json",
+    "source_sha256": "d6e6a688ee3fc23208aef9c7ea67333ebec591d2ac3e73b2217abc4de978bdec",
+    "destination": "results/reference/episodes/final/fixed15.json",
+    "destination_sha256": "d6e6a688ee3fc23208aef9c7ea67333ebec591d2ac3e73b2217abc4de978bdec",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/fixed25.json",
+    "source_sha256": "bf822a8be83f66548bc643d39192974a372db77fafdc3cc2a50d9072ccaeb67c",
+    "destination": "results/reference/episodes/final/fixed25.json",
+    "destination_sha256": "bf822a8be83f66548bc643d39192974a372db77fafdc3cc2a50d9072ccaeb67c",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/fixed40.json",
+    "source_sha256": "954ae0070a350ac78acf10ccb6f158204315c6405e1499854562b57d6b638682",
+    "destination": "results/reference/episodes/final/fixed40.json",
+    "destination_sha256": "954ae0070a350ac78acf10ccb6f158204315c6405e1499854562b57d6b638682",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/stateless_run1_g140_c63.json",
+    "source_sha256": "878fce042ceddf3e7f00a85c86bc0f917801778e9adeab3a34c20a1387fd1592",
+    "destination": "results/reference/episodes/final/stateless_run1_g140_c63.json",
+    "destination_sha256": "878fce042ceddf3e7f00a85c86bc0f917801778e9adeab3a34c20a1387fd1592",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/fixed30.json",
+    "source_sha256": "b9ebc3a423bd02911ee9e0ef6fa79550f903d4d870cd4d958454fb5a5268e19a",
+    "destination": "results/reference/episodes/final/fixed30.json",
+    "destination_sha256": "b9ebc3a423bd02911ee9e0ef6fa79550f903d4d870cd4d958454fb5a5268e19a",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/fixed20.json",
+    "source_sha256": "676f65648b254fb9ea6b9b3590bddd3af9e3b7abca3e0dd75b0652e4e241572a",
+    "destination": "results/reference/episodes/final/fixed20.json",
+    "destination_sha256": "676f65648b254fb9ea6b9b3590bddd3af9e3b7abca3e0dd75b0652e4e241572a",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/recurrent_run2_g140_c41.json",
+    "source_sha256": "da29d659c886746ff03e799a54b6ac3dd76d7765a1e07f592d0809ac7473e77f",
+    "destination": "results/reference/episodes/final/recurrent_run2_g140_c41.json",
+    "destination_sha256": "da29d659c886746ff03e799a54b6ac3dd76d7765a1e07f592d0809ac7473e77f",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/fixed35.json",
+    "source_sha256": "2f96685ad766b104585700e99f052c517cc9e10a989a1cf13f9b7d39255a7aed",
+    "destination": "results/reference/episodes/final/fixed35.json",
+    "destination_sha256": "2f96685ad766b104585700e99f052c517cc9e10a989a1cf13f9b7d39255a7aed",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/distilled_h1_d3_balanced.json",
+    "source_sha256": "4c9bbe666a401ae6ce0b43904e5e30f566b7920be47b5499794b17eaa8a53b5f",
+    "destination": "results/reference/episodes/final/distilled_h1_d3_balanced.json",
+    "destination_sha256": "4c9bbe666a401ae6ce0b43904e5e30f566b7920be47b5499794b17eaa8a53b5f",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/fixed50.json",
+    "source_sha256": "8b6ccd1b2f106134d4cf314f44c60a8be441f528023df1b6c8f6f5381e289918",
+    "destination": "results/reference/episodes/final/fixed50.json",
+    "destination_sha256": "8b6ccd1b2f106134d4cf314f44c60a8be441f528023df1b6c8f6f5381e289918",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/recurrent_run1_g130_c45.json",
+    "source_sha256": "3c324d76aea1d4f2b76808bcffa0f9353826768dce14dad935fecef0be29bc24",
+    "destination": "results/reference/episodes/final/recurrent_run1_g130_c45.json",
+    "destination_sha256": "3c324d76aea1d4f2b76808bcffa0f9353826768dce14dad935fecef0be29bc24",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/recurrent_run3_g040_c15.json",
+    "source_sha256": "b6baa8fe7a78a687869aa5dc2adf7ebdfe570dc7a34dca051f3c143dc9f4b783",
+    "destination": "results/reference/episodes/final/recurrent_run3_g040_c15.json",
+    "destination_sha256": "b6baa8fe7a78a687869aa5dc2adf7ebdfe570dc7a34dca051f3c143dc9f4b783",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/simple_run1_g010_c19.json",
+    "source_sha256": "6609b815e935843de69c9c8f8630fa0719166cb67f7ebe1ab1ad84f6d03652f9",
+    "destination": "results/reference/episodes/final/simple_run1_g010_c19.json",
+    "destination_sha256": "6609b815e935843de69c9c8f8630fa0719166cb67f7ebe1ab1ad84f6d03652f9",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/stateless_run2_g090_c24.json",
+    "source_sha256": "d6c5a2b56602cc9d7ed848f196fb4c97223c73ba5195cfa895bf6375ec9ae761",
+    "destination": "results/reference/episodes/final/stateless_run2_g090_c24.json",
+    "destination_sha256": "d6c5a2b56602cc9d7ed848f196fb4c97223c73ba5195cfa895bf6375ec9ae761",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/fixed10.json",
+    "source_sha256": "63f2f015a4742984fd989deec331a122c89cc6c187bc4102dd86fdc2f2ddb5c9",
+    "destination": "results/reference/episodes/final/fixed10.json",
+    "destination_sha256": "63f2f015a4742984fd989deec331a122c89cc6c187bc4102dd86fdc2f2ddb5c9",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/simple_run2_g080_c29.json",
+    "source_sha256": "7c1f0a3dfb0a1659139e15edbd42b681d551939a994b588d812db0627d1894a6",
+    "destination": "results/reference/episodes/final/simple_run2_g080_c29.json",
+    "destination_sha256": "7c1f0a3dfb0a1659139e15edbd42b681d551939a994b588d812db0627d1894a6",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/frequency_matched_random.json",
+    "source_sha256": "470c392f23872b3616f912c6b24d78480a5fdea1712a5490c87e158317480c0e",
+    "destination": "results/reference/episodes/final/frequency_matched_random.json",
+    "destination_sha256": "470c392f23872b3616f912c6b24d78480a5fdea1712a5490c87e158317480c0e",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/stateless_run3_g001_c26.json",
+    "source_sha256": "be808c00a5b808fcd0b56d1835125c419c70d1a51e9be591ef26f9caa1ca7e67",
+    "destination": "results/reference/episodes/final/stateless_run3_g001_c26.json",
+    "destination_sha256": "be808c00a5b808fcd0b56d1835125c419c70d1a51e9be591ef26f9caa1ca7e67",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/final/fixed45.json",
+    "source_sha256": "a7a4700416d3629dd438274a83d9a2c467c190317049372a9ccf427537a3e5ee",
+    "destination": "results/reference/episodes/final/fixed45.json",
+    "destination_sha256": "a7a4700416d3629dd438274a83d9a2c467c190317049372a9ccf427537a3e5ee",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/simple_run3_g080_c27.json",
+    "source_sha256": "4eda6cabf658d683e673cf614311408f49ac1fd892fb2fa659aeddeac65bc8a4",
+    "destination": "results/reference/episodes/legacy/simple_run3_g080_c27.json",
+    "destination_sha256": "4eda6cabf658d683e673cf614311408f49ac1fd892fb2fa659aeddeac65bc8a4",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/fixed15.json",
+    "source_sha256": "5638347299aee18bb8aa96864f790b3b8b3cfacd4e74fce5ffe9f94118a36cc5",
+    "destination": "results/reference/episodes/legacy/fixed15.json",
+    "destination_sha256": "5638347299aee18bb8aa96864f790b3b8b3cfacd4e74fce5ffe9f94118a36cc5",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/fixed25.json",
+    "source_sha256": "2dd12dd16f1f639e3019cb41b8c9a0c4b696fdc1633f99cb21923fda34338212",
+    "destination": "results/reference/episodes/legacy/fixed25.json",
+    "destination_sha256": "2dd12dd16f1f639e3019cb41b8c9a0c4b696fdc1633f99cb21923fda34338212",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/fixed40.json",
+    "source_sha256": "1b9bfb9084c3f0e6298f2b2dd092b16d03e1219fe36f9320d00a524d2374e324",
+    "destination": "results/reference/episodes/legacy/fixed40.json",
+    "destination_sha256": "1b9bfb9084c3f0e6298f2b2dd092b16d03e1219fe36f9320d00a524d2374e324",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/stateless_run1_g140_c63.json",
+    "source_sha256": "64530c07b5d68ca8d934aea6a9e79ed5cbeaeb35f8af3d29097f1ae530c5d91c",
+    "destination": "results/reference/episodes/legacy/stateless_run1_g140_c63.json",
+    "destination_sha256": "64530c07b5d68ca8d934aea6a9e79ed5cbeaeb35f8af3d29097f1ae530c5d91c",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/fixed30.json",
+    "source_sha256": "4c5e85fd532084be51544177b80e3c132ec8b8fd5e890381c563f79bf987aed5",
+    "destination": "results/reference/episodes/legacy/fixed30.json",
+    "destination_sha256": "4c5e85fd532084be51544177b80e3c132ec8b8fd5e890381c563f79bf987aed5",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/fixed20.json",
+    "source_sha256": "9f2c5954bb18c82cf2c50a0284afcfcdbd174c55fae1d275f2ae30dea5edfc1e",
+    "destination": "results/reference/episodes/legacy/fixed20.json",
+    "destination_sha256": "9f2c5954bb18c82cf2c50a0284afcfcdbd174c55fae1d275f2ae30dea5edfc1e",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/recurrent_run2_g140_c41.json",
+    "source_sha256": "f675e2dd2b78c8334b898603467c8c43554fe6c1a8c8d63682ae3360652d1d4f",
+    "destination": "results/reference/episodes/legacy/recurrent_run2_g140_c41.json",
+    "destination_sha256": "f675e2dd2b78c8334b898603467c8c43554fe6c1a8c8d63682ae3360652d1d4f",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/fixed35.json",
+    "source_sha256": "e800be1ec1d9b83128314ac8f44fcfdf13361ae39eecf220356998e4cf46cabf",
+    "destination": "results/reference/episodes/legacy/fixed35.json",
+    "destination_sha256": "e800be1ec1d9b83128314ac8f44fcfdf13361ae39eecf220356998e4cf46cabf",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/distilled_h1_d3_balanced.json",
+    "source_sha256": "f0294cd4640aee30f59b849be820b0f2cdfb0ed5e681f88a7c031f6a3c0af4a9",
+    "destination": "results/reference/episodes/legacy/distilled_h1_d3_balanced.json",
+    "destination_sha256": "f0294cd4640aee30f59b849be820b0f2cdfb0ed5e681f88a7c031f6a3c0af4a9",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/fixed50.json",
+    "source_sha256": "acc6164a758599829b255cb478619df5a283abcba2979df07349ab16235846c4",
+    "destination": "results/reference/episodes/legacy/fixed50.json",
+    "destination_sha256": "acc6164a758599829b255cb478619df5a283abcba2979df07349ab16235846c4",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/recurrent_run1_g130_c45.json",
+    "source_sha256": "31ff66ee6e53f8a967710934396278bbaf32762a676cf338ed9a96a04415ef5a",
+    "destination": "results/reference/episodes/legacy/recurrent_run1_g130_c45.json",
+    "destination_sha256": "31ff66ee6e53f8a967710934396278bbaf32762a676cf338ed9a96a04415ef5a",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/recurrent_run3_g040_c15.json",
+    "source_sha256": "560947fda2c401af8467b770b3c482b51e05aecb8519da31835d15f4e9578d1d",
+    "destination": "results/reference/episodes/legacy/recurrent_run3_g040_c15.json",
+    "destination_sha256": "560947fda2c401af8467b770b3c482b51e05aecb8519da31835d15f4e9578d1d",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/simple_run1_g010_c19.json",
+    "source_sha256": "aec7ed614776868764d015b6fbd2eae1bf1ece5e4e8b28fd9f21f63feed7cb19",
+    "destination": "results/reference/episodes/legacy/simple_run1_g010_c19.json",
+    "destination_sha256": "aec7ed614776868764d015b6fbd2eae1bf1ece5e4e8b28fd9f21f63feed7cb19",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/stateless_run2_g090_c24.json",
+    "source_sha256": "118a4c8eeff0e86ff07fe24ad137d58297d7144510033fbb14225cbb4b5b116a",
+    "destination": "results/reference/episodes/legacy/stateless_run2_g090_c24.json",
+    "destination_sha256": "118a4c8eeff0e86ff07fe24ad137d58297d7144510033fbb14225cbb4b5b116a",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/fixed10.json",
+    "source_sha256": "fb54c9ad61a9e558624549479ec9a438363a7320ebd26d03d5f1b37da12cfad8",
+    "destination": "results/reference/episodes/legacy/fixed10.json",
+    "destination_sha256": "fb54c9ad61a9e558624549479ec9a438363a7320ebd26d03d5f1b37da12cfad8",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/simple_run2_g080_c29.json",
+    "source_sha256": "6b1acbd353ad67b9630be32db48365631d77034cd7c8e04a3ee2e52105ab8b31",
+    "destination": "results/reference/episodes/legacy/simple_run2_g080_c29.json",
+    "destination_sha256": "6b1acbd353ad67b9630be32db48365631d77034cd7c8e04a3ee2e52105ab8b31",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/frequency_matched_random.json",
+    "source_sha256": "77715ffbe8dce8de389f1fa4acad710d1758aa5ba334376a2652e20daef976c4",
+    "destination": "results/reference/episodes/legacy/frequency_matched_random.json",
+    "destination_sha256": "77715ffbe8dce8de389f1fa4acad710d1758aa5ba334376a2652e20daef976c4",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/stateless_run3_g001_c26.json",
+    "source_sha256": "c50689e19439debcb52a562202f5bf973da5bafc659991649812dd88a8d52f12",
+    "destination": "results/reference/episodes/legacy/stateless_run3_g001_c26.json",
+    "destination_sha256": "c50689e19439debcb52a562202f5bf973da5bafc659991649812dd88a8d52f12",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/legacy/fixed45.json",
+    "source_sha256": "457e716f351d3c54b63b3ab43d12a2cfc3f4fae8b2951960f9906aef71541843",
+    "destination": "results/reference/episodes/legacy/fixed45.json",
+    "destination_sha256": "457e716f351d3c54b63b3ab43d12a2cfc3f4fae8b2951960f9906aef71541843",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/information_confirmation/info_confirmation_r4_drop_turn_counter_run2_g050_c26.json",
+    "source_sha256": "72dd080b3c2d4f81ccc3b0ae7e30a2f3d2ee2cb89606b195f141474c30569814",
+    "destination": "results/reference/episodes/information_confirmation/info_confirmation_r4_drop_turn_counter_run2_g050_c26.json",
+    "destination_sha256": "72dd080b3c2d4f81ccc3b0ae7e30a2f3d2ee2cb89606b195f141474c30569814",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/information_confirmation/fixed30.json",
+    "source_sha256": "f7c837f4a8150edaef1c204544ae56162652288d6f6c66c916b5a28e3a9d54f5",
+    "destination": "results/reference/episodes/information_confirmation/fixed30.json",
+    "destination_sha256": "f7c837f4a8150edaef1c204544ae56162652288d6f6c66c916b5a28e3a9d54f5",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/information_confirmation/recurrent_run2_g140_c41.json",
+    "source_sha256": "b1acb2e993b555d9eaf5774e6e82f2b9cbc5cb37aac8070cb6ee651be2c13126",
+    "destination": "results/reference/episodes/information_confirmation/recurrent_run2_g140_c41.json",
+    "destination_sha256": "b1acb2e993b555d9eaf5774e6e82f2b9cbc5cb37aac8070cb6ee651be2c13126",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/episodes/information_confirmation/distilled_h1_d3_balanced.json",
+    "source_sha256": "d9c24e5272c0dd05db7ea482f7b120aa9d250cbafd2054b8f2011d9621893cf0",
+    "destination": "results/reference/episodes/information_confirmation/distilled_h1_d3_balanced.json",
+    "destination_sha256": "d9c24e5272c0dd05db7ea482f7b120aa9d250cbafd2054b8f2011d9621893cf0",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/environment_manifests/final.json",
+    "source_sha256": "1215f6268d5cd3a4a0b2da6d0ff64b3e7d1599eca533a4e588593050ced7131b",
+    "destination": "results/reference/environment_manifests/final.json",
+    "destination_sha256": "1215f6268d5cd3a4a0b2da6d0ff64b3e7d1599eca533a4e588593050ced7131b",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/environment_manifests/legacy.json",
+    "source_sha256": "ef43e7c0c261a29a8d9f92a86b6f7277647343e9c186c42ed6b274a4916fc8e3",
+    "destination": "results/reference/environment_manifests/legacy.json",
+    "destination_sha256": "ef43e7c0c261a29a8d9f92a86b6f7277647343e9c186c42ed6b274a4916fc8e3",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/environment_manifests/training.json",
+    "source_sha256": "4b8b8d5d8e1751d88713de4fd90a9d61c1dd67e470e7218237f0a94ea3b99a90",
+    "destination": "results/reference/environment_manifests/training.json",
+    "destination_sha256": "4b8b8d5d8e1751d88713de4fd90a9d61c1dd67e470e7218237f0a94ea3b99a90",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/environment_manifests/information_confirmation.json",
+    "source_sha256": "817e19f5f5b0d27228be6d8226c4fd827ebb02272a686d72aa3b1074a5c51684",
+    "destination": "results/reference/environment_manifests/information_confirmation.json",
+    "destination_sha256": "817e19f5f5b0d27228be6d8226c4fd827ebb02272a686d72aa3b1074a5c51684",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/environment_manifests/selection.json",
+    "source_sha256": "90b036bd28319fc3fda000f9fd4a934500a8a76bcab528a25cad030801e89ad0",
+    "destination": "results/reference/environment_manifests/selection.json",
+    "destination_sha256": "90b036bd28319fc3fda000f9fd4a934500a8a76bcab528a25cad030801e89ad0",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/information_confirmation/info_confirmation_r4_drop_turn_counter_run2_g050_c26.json",
+    "source_sha256": "3f4591382b61bb025947e93c0bf6c08cc0876c7cbe7261325498d5150aa6767a",
+    "destination": "results/reference/final_comparisons/information_confirmation/info_confirmation_r4_drop_turn_counter_run2_g050_c26.json",
+    "destination_sha256": "3f4591382b61bb025947e93c0bf6c08cc0876c7cbe7261325498d5150aa6767a",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/information_confirmation/recurrent_run2_g140_c41.json",
+    "source_sha256": "1b64548e2f3eb4dea75e9af67bdc199274efd321ad734596bdfe7a5334779e82",
+    "destination": "results/reference/final_comparisons/information_confirmation/recurrent_run2_g140_c41.json",
+    "destination_sha256": "1b64548e2f3eb4dea75e9af67bdc199274efd321ad734596bdfe7a5334779e82",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/information_confirmation/distilled_h1_d3_balanced.json",
+    "source_sha256": "15ac071c196e74b4dcfa4beb4996bb28ad93ddab70fef6a748354eac7325eea3",
+    "destination": "results/reference/final_comparisons/information_confirmation/distilled_h1_d3_balanced.json",
+    "destination_sha256": "15ac071c196e74b4dcfa4beb4996bb28ad93ddab70fef6a748354eac7325eea3",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/simple_run3_g080_c27.json",
+    "source_sha256": "1b2c0044e949aeecfc09c0952ef5a7144cd6c67812f7f5a2bac71c6cad6f3590",
+    "destination": "results/reference/final_comparisons/legacy/simple_run3_g080_c27.json",
+    "destination_sha256": "1b2c0044e949aeecfc09c0952ef5a7144cd6c67812f7f5a2bac71c6cad6f3590",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed15.csv",
+    "source_sha256": "b98d1a49ab7bcf4c650e1fadf9405dd4c14508d6dffa3e051bad95a0550f5433",
+    "destination": "results/reference/final_comparisons/legacy/fixed15.csv",
+    "destination_sha256": "b98d1a49ab7bcf4c650e1fadf9405dd4c14508d6dffa3e051bad95a0550f5433",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed15.json",
+    "source_sha256": "f621d9b967ad09d9e640ab3ea6273f037c7b09e7e9a8984b1006a80cf01cbddb",
+    "destination": "results/reference/final_comparisons/legacy/fixed15.json",
+    "destination_sha256": "f621d9b967ad09d9e640ab3ea6273f037c7b09e7e9a8984b1006a80cf01cbddb",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed25.json",
+    "source_sha256": "73b5a680401d78757c7ad927753f0fc585ecc303dde8247f097a665cbbdbeb0f",
+    "destination": "results/reference/final_comparisons/legacy/fixed25.json",
+    "destination_sha256": "73b5a680401d78757c7ad927753f0fc585ecc303dde8247f097a665cbbdbeb0f",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed40.json",
+    "source_sha256": "a29b0eb3001f1a6d031783fe51fd45fa96f65f45a28a5f2ba8591a50701ac348",
+    "destination": "results/reference/final_comparisons/legacy/fixed40.json",
+    "destination_sha256": "a29b0eb3001f1a6d031783fe51fd45fa96f65f45a28a5f2ba8591a50701ac348",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/stateless_run1_g140_c63.json",
+    "source_sha256": "b74e6b03e05a8b35dd1323f89711ba75d61f5fb09346895d632ea4517f3d6cc6",
+    "destination": "results/reference/final_comparisons/legacy/stateless_run1_g140_c63.json",
+    "destination_sha256": "b74e6b03e05a8b35dd1323f89711ba75d61f5fb09346895d632ea4517f3d6cc6",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed30.json",
+    "source_sha256": "19420793404fddfcda3d5c04a8119fcf3b4c24948c02af7dc2cf9089a24b8d39",
+    "destination": "results/reference/final_comparisons/legacy/fixed30.json",
+    "destination_sha256": "19420793404fddfcda3d5c04a8119fcf3b4c24948c02af7dc2cf9089a24b8d39",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed20.json",
+    "source_sha256": "98fb86251562b735ecfb766a52c580e1414a75aa025bda5f276046a7646580d3",
+    "destination": "results/reference/final_comparisons/legacy/fixed20.json",
+    "destination_sha256": "98fb86251562b735ecfb766a52c580e1414a75aa025bda5f276046a7646580d3",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/simple_run1_g010_c19.csv",
+    "source_sha256": "6f71895d673ac007accf51daf742d55d45ed6b8172034af35b21b6dae75b1b6c",
+    "destination": "results/reference/final_comparisons/legacy/simple_run1_g010_c19.csv",
+    "destination_sha256": "6f71895d673ac007accf51daf742d55d45ed6b8172034af35b21b6dae75b1b6c",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed45.csv",
+    "source_sha256": "a449c1f3309c61b0343562e1b1b7d92f1ad34bfc1cbdbaf77e5971491a94e4a8",
+    "destination": "results/reference/final_comparisons/legacy/fixed45.csv",
+    "destination_sha256": "a449c1f3309c61b0343562e1b1b7d92f1ad34bfc1cbdbaf77e5971491a94e4a8",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/recurrent_run2_g140_c41.json",
+    "source_sha256": "c5eba282cff23cd1b4395d21727db0bb5f0daf599e902e7980b94d6f1f13d80b",
+    "destination": "results/reference/final_comparisons/legacy/recurrent_run2_g140_c41.json",
+    "destination_sha256": "c5eba282cff23cd1b4395d21727db0bb5f0daf599e902e7980b94d6f1f13d80b",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed50.csv",
+    "source_sha256": "6861736ef00e8aa617893ce31a196b1a1d970d17caee58303410bfc8594ebb2d",
+    "destination": "results/reference/final_comparisons/legacy/fixed50.csv",
+    "destination_sha256": "6861736ef00e8aa617893ce31a196b1a1d970d17caee58303410bfc8594ebb2d",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/frequency_matched_random.csv",
+    "source_sha256": "6f02012204ec2d330e01fbbf440ec43b76d646721a17c77272a4b3c722ad0d89",
+    "destination": "results/reference/final_comparisons/legacy/frequency_matched_random.csv",
+    "destination_sha256": "6f02012204ec2d330e01fbbf440ec43b76d646721a17c77272a4b3c722ad0d89",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed20.csv",
+    "source_sha256": "2bf77f16ccc14ba8a53e8c50a91176398304b915aa7568deb75ceb5b655ab776",
+    "destination": "results/reference/final_comparisons/legacy/fixed20.csv",
+    "destination_sha256": "2bf77f16ccc14ba8a53e8c50a91176398304b915aa7568deb75ceb5b655ab776",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed35.json",
+    "source_sha256": "35d1950b6a14173b8a6ce69e5b3d08ef4d76d781b04e178f07ab8647b7c3f179",
+    "destination": "results/reference/final_comparisons/legacy/fixed35.json",
+    "destination_sha256": "35d1950b6a14173b8a6ce69e5b3d08ef4d76d781b04e178f07ab8647b7c3f179",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed35.csv",
+    "source_sha256": "d3c8504e566a531ea880d94e83080b86b951f8f2eeaa0b873d652f9613a8bcdf",
+    "destination": "results/reference/final_comparisons/legacy/fixed35.csv",
+    "destination_sha256": "d3c8504e566a531ea880d94e83080b86b951f8f2eeaa0b873d652f9613a8bcdf",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/distilled_h1_d3_balanced.csv",
+    "source_sha256": "be2b513c8f014ff6a10be5d9bffcc40971c737dd77a7d3737c236937c3bd6980",
+    "destination": "results/reference/final_comparisons/legacy/distilled_h1_d3_balanced.csv",
+    "destination_sha256": "be2b513c8f014ff6a10be5d9bffcc40971c737dd77a7d3737c236937c3bd6980",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed30.csv",
+    "source_sha256": "8a21444bbb9ccd3bc903ef257919b8cdb8c3b0b03a3f31856660448ead0ff35f",
+    "destination": "results/reference/final_comparisons/legacy/fixed30.csv",
+    "destination_sha256": "8a21444bbb9ccd3bc903ef257919b8cdb8c3b0b03a3f31856660448ead0ff35f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/learned_vs_tuned_fixed.json",
+    "source_sha256": "cecaf910490aff759b7bd72940c47396de0af6f9fc9f3cfb9d41306a662f0dfa",
+    "destination": "results/reference/final_comparisons/legacy/learned_vs_tuned_fixed.json",
+    "destination_sha256": "cecaf910490aff759b7bd72940c47396de0af6f9fc9f3cfb9d41306a662f0dfa",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/simple_run3_g080_c27.csv",
+    "source_sha256": "74e066153dcb254b4c02580dd8ddc9fff08cda17a0baf9a94b474652d1faedc4",
+    "destination": "results/reference/final_comparisons/legacy/simple_run3_g080_c27.csv",
+    "destination_sha256": "74e066153dcb254b4c02580dd8ddc9fff08cda17a0baf9a94b474652d1faedc4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/recurrent_run3_g040_c15.csv",
+    "source_sha256": "4a699c1be195eb464a90a43bd4de3c663988a1b5efa254e404a6f4156d203315",
+    "destination": "results/reference/final_comparisons/legacy/recurrent_run3_g040_c15.csv",
+    "destination_sha256": "4a699c1be195eb464a90a43bd4de3c663988a1b5efa254e404a6f4156d203315",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/simple_run2_g080_c29.csv",
+    "source_sha256": "2045ae80cf86cb973c04f135acdf452097353ef839669ba79b2a35e7a0706c12",
+    "destination": "results/reference/final_comparisons/legacy/simple_run2_g080_c29.csv",
+    "destination_sha256": "2045ae80cf86cb973c04f135acdf452097353ef839669ba79b2a35e7a0706c12",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/distilled_h1_d3_balanced.json",
+    "source_sha256": "88b9ccc75d10cff8593d45f3d55165826694de2681d507c503a2c05709983623",
+    "destination": "results/reference/final_comparisons/legacy/distilled_h1_d3_balanced.json",
+    "destination_sha256": "88b9ccc75d10cff8593d45f3d55165826694de2681d507c503a2c05709983623",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/recurrent_vs_stateless.json",
+    "source_sha256": "e56439b2fbd37f58f6633889f3c6a0a26be274e8278bf97a3563edb5d5f2972d",
+    "destination": "results/reference/final_comparisons/legacy/recurrent_vs_stateless.json",
+    "destination_sha256": "e56439b2fbd37f58f6633889f3c6a0a26be274e8278bf97a3563edb5d5f2972d",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/recurrent_run2_g140_c41.csv",
+    "source_sha256": "f24e627a3e322c2a68461082f77b57e94cadd796dd119090c78d690cc4489a91",
+    "destination": "results/reference/final_comparisons/legacy/recurrent_run2_g140_c41.csv",
+    "destination_sha256": "f24e627a3e322c2a68461082f77b57e94cadd796dd119090c78d690cc4489a91",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed50.json",
+    "source_sha256": "4c4c9b9668b734787b28e5cb0f96833e258944b96cd49b521a5174fbab4ace91",
+    "destination": "results/reference/final_comparisons/legacy/fixed50.json",
+    "destination_sha256": "4c4c9b9668b734787b28e5cb0f96833e258944b96cd49b521a5174fbab4ace91",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/stateless_run3_g001_c26.csv",
+    "source_sha256": "b563bbe1b70e194807544ab8079ab733d65421a464169b0de9b2554d75c80afa",
+    "destination": "results/reference/final_comparisons/legacy/stateless_run3_g001_c26.csv",
+    "destination_sha256": "b563bbe1b70e194807544ab8079ab733d65421a464169b0de9b2554d75c80afa",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/recurrent_run1_g130_c45.json",
+    "source_sha256": "bb68ecb5b05317d99f04ce59a3134d28b035cb2fa3716c65fbd10fe96a3f0338",
+    "destination": "results/reference/final_comparisons/legacy/recurrent_run1_g130_c45.json",
+    "destination_sha256": "bb68ecb5b05317d99f04ce59a3134d28b035cb2fa3716c65fbd10fe96a3f0338",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/recurrent_run3_g040_c15.json",
+    "source_sha256": "e23afb9d5ef748d7e13e4525c5eb9f7f4827585a2f4465df211554647e8f1736",
+    "destination": "results/reference/final_comparisons/legacy/recurrent_run3_g040_c15.json",
+    "destination_sha256": "e23afb9d5ef748d7e13e4525c5eb9f7f4827585a2f4465df211554647e8f1736",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/simple_run1_g010_c19.json",
+    "source_sha256": "9fb90d72c877303b12d179f091ba16d4cde1641bcc1f45c67b54ca1dc9615031",
+    "destination": "results/reference/final_comparisons/legacy/simple_run1_g010_c19.json",
+    "destination_sha256": "9fb90d72c877303b12d179f091ba16d4cde1641bcc1f45c67b54ca1dc9615031",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/stateless_run2_g090_c24.csv",
+    "source_sha256": "e192e95a1e8808175fc0ba711250577ac71df331dd75c11b30ed19149b30ffff",
+    "destination": "results/reference/final_comparisons/legacy/stateless_run2_g090_c24.csv",
+    "destination_sha256": "e192e95a1e8808175fc0ba711250577ac71df331dd75c11b30ed19149b30ffff",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/learned_vs_random.json",
+    "source_sha256": "620ee908e54c59f7eab204e444acbc54da00eed7d3c9c109cb235df6ea1504d8",
+    "destination": "results/reference/final_comparisons/legacy/learned_vs_random.json",
+    "destination_sha256": "620ee908e54c59f7eab204e444acbc54da00eed7d3c9c109cb235df6ea1504d8",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed25.csv",
+    "source_sha256": "53177d9196b85bf2ee800526428ddc02e5cadd14c62a8a73bfb61afe28ac81e4",
+    "destination": "results/reference/final_comparisons/legacy/fixed25.csv",
+    "destination_sha256": "53177d9196b85bf2ee800526428ddc02e5cadd14c62a8a73bfb61afe28ac81e4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed10.csv",
+    "source_sha256": "77a4010a771dc8a346bb95aededee6b87c9ffc3864c7767431a35bd43afc03e5",
+    "destination": "results/reference/final_comparisons/legacy/fixed10.csv",
+    "destination_sha256": "77a4010a771dc8a346bb95aededee6b87c9ffc3864c7767431a35bd43afc03e5",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/stateless_run1_g140_c63.csv",
+    "source_sha256": "bf85302864278b209acba1181d92a5132c63dcdd3e0e5e36be576182fe3d7f29",
+    "destination": "results/reference/final_comparisons/legacy/stateless_run1_g140_c63.csv",
+    "destination_sha256": "bf85302864278b209acba1181d92a5132c63dcdd3e0e5e36be576182fe3d7f29",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/stateless_run2_g090_c24.json",
+    "source_sha256": "cb5f44496e924d23b9e61e599c5eb8a654ef230bcc00024c5a5c42e47fbcfb0e",
+    "destination": "results/reference/final_comparisons/legacy/stateless_run2_g090_c24.json",
+    "destination_sha256": "cb5f44496e924d23b9e61e599c5eb8a654ef230bcc00024c5a5c42e47fbcfb0e",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed10.json",
+    "source_sha256": "102dfc9ccfe885f409bf261d73572a3241c3fa7c2e64b11a4f9b456bc7427991",
+    "destination": "results/reference/final_comparisons/legacy/fixed10.json",
+    "destination_sha256": "102dfc9ccfe885f409bf261d73572a3241c3fa7c2e64b11a4f9b456bc7427991",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/simple_run2_g080_c29.json",
+    "source_sha256": "cbff265c03b878f117703411e3ae998751352ebceea2fdeaf29f54f49d92e70d",
+    "destination": "results/reference/final_comparisons/legacy/simple_run2_g080_c29.json",
+    "destination_sha256": "cbff265c03b878f117703411e3ae998751352ebceea2fdeaf29f54f49d92e70d",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/frequency_matched_random.json",
+    "source_sha256": "0ca2a82554eadd9edbf5e3afd22e69282d2dd92e1d3b7ef46f9550201bc80390",
+    "destination": "results/reference/final_comparisons/legacy/frequency_matched_random.json",
+    "destination_sha256": "0ca2a82554eadd9edbf5e3afd22e69282d2dd92e1d3b7ef46f9550201bc80390",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/recurrent_run1_g130_c45.csv",
+    "source_sha256": "b4b3b17e2929e1d655d0958cce68b7ae26bf9c5bf5e30155237e8913e02fa7d1",
+    "destination": "results/reference/final_comparisons/legacy/recurrent_run1_g130_c45.csv",
+    "destination_sha256": "b4b3b17e2929e1d655d0958cce68b7ae26bf9c5bf5e30155237e8913e02fa7d1",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed40.csv",
+    "source_sha256": "888e662065b78096f34418c51c4d8c39dd09e31fc89c85bdf959d90e036d89c7",
+    "destination": "results/reference/final_comparisons/legacy/fixed40.csv",
+    "destination_sha256": "888e662065b78096f34418c51c4d8c39dd09e31fc89c85bdf959d90e036d89c7",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/stateless_run3_g001_c26.json",
+    "source_sha256": "b72ac5c3b8561579832af0dc529b01d408964205411d429bfff1b2d8012aa887",
+    "destination": "results/reference/final_comparisons/legacy/stateless_run3_g001_c26.json",
+    "destination_sha256": "b72ac5c3b8561579832af0dc529b01d408964205411d429bfff1b2d8012aa887",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/legacy/fixed45.json",
+    "source_sha256": "60f03f8fb94c1f2fb1e27060664a2286c7ed99a248c5cf179f493dbb7caf0395",
+    "destination": "results/reference/final_comparisons/legacy/fixed45.json",
+    "destination_sha256": "60f03f8fb94c1f2fb1e27060664a2286c7ed99a248c5cf179f493dbb7caf0395",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/simple_run3_g080_c27.json",
+    "source_sha256": "344652b722871da5cd6a29611f68a2356944df689308c8e734474ed2f962f76d",
+    "destination": "results/reference/final_comparisons/final/simple_run3_g080_c27.json",
+    "destination_sha256": "344652b722871da5cd6a29611f68a2356944df689308c8e734474ed2f962f76d",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed15.csv",
+    "source_sha256": "2f928da019d7e33116181985c6ebc4a292d0a0760896bd6d6c8a5e50a560c151",
+    "destination": "results/reference/final_comparisons/final/fixed15.csv",
+    "destination_sha256": "2f928da019d7e33116181985c6ebc4a292d0a0760896bd6d6c8a5e50a560c151",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed15.json",
+    "source_sha256": "578997c48b61f3d51f09b1f3b8fd05d143b08ff4e1d4d9db49c0c16c29a79ac1",
+    "destination": "results/reference/final_comparisons/final/fixed15.json",
+    "destination_sha256": "578997c48b61f3d51f09b1f3b8fd05d143b08ff4e1d4d9db49c0c16c29a79ac1",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed25.json",
+    "source_sha256": "93eaf73885d1c478aff0d72847f60acf142118608d87a3fc339753415d27fc6d",
+    "destination": "results/reference/final_comparisons/final/fixed25.json",
+    "destination_sha256": "93eaf73885d1c478aff0d72847f60acf142118608d87a3fc339753415d27fc6d",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed40.json",
+    "source_sha256": "1e64f3c18c821d686b2255eb80cd639c2cf05d0234f0426f6e48d1d617133586",
+    "destination": "results/reference/final_comparisons/final/fixed40.json",
+    "destination_sha256": "1e64f3c18c821d686b2255eb80cd639c2cf05d0234f0426f6e48d1d617133586",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/stateless_run1_g140_c63.json",
+    "source_sha256": "090d404f241d158eb29d64307c67c5c3fea77016e7be6fc177c4b6e622458205",
+    "destination": "results/reference/final_comparisons/final/stateless_run1_g140_c63.json",
+    "destination_sha256": "090d404f241d158eb29d64307c67c5c3fea77016e7be6fc177c4b6e622458205",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed30.json",
+    "source_sha256": "0abec35850da1c4b254b152bde1a60f1f8ae5a707eb3f158545ec0068304d784",
+    "destination": "results/reference/final_comparisons/final/fixed30.json",
+    "destination_sha256": "0abec35850da1c4b254b152bde1a60f1f8ae5a707eb3f158545ec0068304d784",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed20.json",
+    "source_sha256": "36ac2cb14c666fa0920f394c6157d3af96ecd8a0681fbdd27cc89fcb3ff5efd7",
+    "destination": "results/reference/final_comparisons/final/fixed20.json",
+    "destination_sha256": "36ac2cb14c666fa0920f394c6157d3af96ecd8a0681fbdd27cc89fcb3ff5efd7",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/simple_run1_g010_c19.csv",
+    "source_sha256": "1702da1d016ca26cd658aff5cc5f817dc0cafad4b39e9641c1c6560e9c7cd179",
+    "destination": "results/reference/final_comparisons/final/simple_run1_g010_c19.csv",
+    "destination_sha256": "1702da1d016ca26cd658aff5cc5f817dc0cafad4b39e9641c1c6560e9c7cd179",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed45.csv",
+    "source_sha256": "89c4180c022a147dcafec7c062db8872ba8986fe9a32ee4ba958e01bff238f0c",
+    "destination": "results/reference/final_comparisons/final/fixed45.csv",
+    "destination_sha256": "89c4180c022a147dcafec7c062db8872ba8986fe9a32ee4ba958e01bff238f0c",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/recurrent_run2_g140_c41.json",
+    "source_sha256": "74fb17236c70bacc5ddb6985bcc71344e86aa75abcad63bf47f2f735fcb8b1af",
+    "destination": "results/reference/final_comparisons/final/recurrent_run2_g140_c41.json",
+    "destination_sha256": "74fb17236c70bacc5ddb6985bcc71344e86aa75abcad63bf47f2f735fcb8b1af",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed50.csv",
+    "source_sha256": "9538038aad141ea60776d9e5ce03d5a2e83cea30b56cfb55e8fb1ff8477e7d9e",
+    "destination": "results/reference/final_comparisons/final/fixed50.csv",
+    "destination_sha256": "9538038aad141ea60776d9e5ce03d5a2e83cea30b56cfb55e8fb1ff8477e7d9e",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/frequency_matched_random.csv",
+    "source_sha256": "6db56154a6ae69925f290650daaf7fe926a00f5c4d349c76a57919111b346a7b",
+    "destination": "results/reference/final_comparisons/final/frequency_matched_random.csv",
+    "destination_sha256": "6db56154a6ae69925f290650daaf7fe926a00f5c4d349c76a57919111b346a7b",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed20.csv",
+    "source_sha256": "0a8fcb5e77b6e270c6992b5e6278073b5c0c627e3fd68d984c5a1b0670f35aa8",
+    "destination": "results/reference/final_comparisons/final/fixed20.csv",
+    "destination_sha256": "0a8fcb5e77b6e270c6992b5e6278073b5c0c627e3fd68d984c5a1b0670f35aa8",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed35.json",
+    "source_sha256": "cd8ca9632b9ff7a774246fa37f204c81a15a6a0a9cd22601e8971d626337d376",
+    "destination": "results/reference/final_comparisons/final/fixed35.json",
+    "destination_sha256": "cd8ca9632b9ff7a774246fa37f204c81a15a6a0a9cd22601e8971d626337d376",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed35.csv",
+    "source_sha256": "866a047e658714bc897c284f08238f2f83a8bd19bf8e988cbb18ea7d3dc8eb5f",
+    "destination": "results/reference/final_comparisons/final/fixed35.csv",
+    "destination_sha256": "866a047e658714bc897c284f08238f2f83a8bd19bf8e988cbb18ea7d3dc8eb5f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/distilled_h1_d3_balanced.csv",
+    "source_sha256": "92e8306b6e09f1f60b473ad68d7dbbccb53a7e7c350888883b485392292e40e4",
+    "destination": "results/reference/final_comparisons/final/distilled_h1_d3_balanced.csv",
+    "destination_sha256": "92e8306b6e09f1f60b473ad68d7dbbccb53a7e7c350888883b485392292e40e4",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed30.csv",
+    "source_sha256": "40ec9de4e44cece5e2fbb908b0f2eb4aa23a893bd00f33d8fa8f21e3ea0964d9",
+    "destination": "results/reference/final_comparisons/final/fixed30.csv",
+    "destination_sha256": "40ec9de4e44cece5e2fbb908b0f2eb4aa23a893bd00f33d8fa8f21e3ea0964d9",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/learned_vs_tuned_fixed.json",
+    "source_sha256": "bf971a26c2bb4a22a47854790172e35f8d1047ad78bdf0f618e97b2dda44445b",
+    "destination": "results/reference/final_comparisons/final/learned_vs_tuned_fixed.json",
+    "destination_sha256": "bf971a26c2bb4a22a47854790172e35f8d1047ad78bdf0f618e97b2dda44445b",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/simple_run3_g080_c27.csv",
+    "source_sha256": "f8eb8a3167069fd0fdcdcf4fb9320febf1855f09780716298e1e612fa5d175de",
+    "destination": "results/reference/final_comparisons/final/simple_run3_g080_c27.csv",
+    "destination_sha256": "f8eb8a3167069fd0fdcdcf4fb9320febf1855f09780716298e1e612fa5d175de",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/recurrent_run3_g040_c15.csv",
+    "source_sha256": "132b61553be55c26a03c7939e926bbe308bdb4db68ef3919bd597c555eb5275b",
+    "destination": "results/reference/final_comparisons/final/recurrent_run3_g040_c15.csv",
+    "destination_sha256": "132b61553be55c26a03c7939e926bbe308bdb4db68ef3919bd597c555eb5275b",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/simple_run2_g080_c29.csv",
+    "source_sha256": "501cc6061d0500c406ccecf0839cb64ef7ab7893edd978dc1fe88c4943ade423",
+    "destination": "results/reference/final_comparisons/final/simple_run2_g080_c29.csv",
+    "destination_sha256": "501cc6061d0500c406ccecf0839cb64ef7ab7893edd978dc1fe88c4943ade423",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/distilled_h1_d3_balanced.json",
+    "source_sha256": "5d06720969b4bf235934db8ea8f0cb77262285e2d13e20b8aabda59d7456f803",
+    "destination": "results/reference/final_comparisons/final/distilled_h1_d3_balanced.json",
+    "destination_sha256": "5d06720969b4bf235934db8ea8f0cb77262285e2d13e20b8aabda59d7456f803",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/recurrent_vs_stateless.json",
+    "source_sha256": "de06c0831382916ba3fa0db5d969fb8e69edd5d2d7b16abfe2ede761bec5f249",
+    "destination": "results/reference/final_comparisons/final/recurrent_vs_stateless.json",
+    "destination_sha256": "de06c0831382916ba3fa0db5d969fb8e69edd5d2d7b16abfe2ede761bec5f249",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/recurrent_run2_g140_c41.csv",
+    "source_sha256": "454ca7d0c53164524b9bec975cd404753f6c523cbfed094c0920c44aeea05a82",
+    "destination": "results/reference/final_comparisons/final/recurrent_run2_g140_c41.csv",
+    "destination_sha256": "454ca7d0c53164524b9bec975cd404753f6c523cbfed094c0920c44aeea05a82",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed50.json",
+    "source_sha256": "73bf228cbf163665fc50d8329fdd95a60cfd76a5580dde09a17aa9f8b79f2fa8",
+    "destination": "results/reference/final_comparisons/final/fixed50.json",
+    "destination_sha256": "73bf228cbf163665fc50d8329fdd95a60cfd76a5580dde09a17aa9f8b79f2fa8",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/stateless_run3_g001_c26.csv",
+    "source_sha256": "f62e3d543bd535b783a75ff29fc5dd019c9ff1b3c8b4f564bb3fc4897e8ba32e",
+    "destination": "results/reference/final_comparisons/final/stateless_run3_g001_c26.csv",
+    "destination_sha256": "f62e3d543bd535b783a75ff29fc5dd019c9ff1b3c8b4f564bb3fc4897e8ba32e",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/recurrent_run1_g130_c45.json",
+    "source_sha256": "3a3c635a8a1cb65011d74de8da5022c8b973fd03b44d04690e8ef4172e8ff4c0",
+    "destination": "results/reference/final_comparisons/final/recurrent_run1_g130_c45.json",
+    "destination_sha256": "3a3c635a8a1cb65011d74de8da5022c8b973fd03b44d04690e8ef4172e8ff4c0",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/recurrent_run3_g040_c15.json",
+    "source_sha256": "8961c79e7da24ddbc11a833a804862d39152dd8bee085b58c053ac369bcc5bb7",
+    "destination": "results/reference/final_comparisons/final/recurrent_run3_g040_c15.json",
+    "destination_sha256": "8961c79e7da24ddbc11a833a804862d39152dd8bee085b58c053ac369bcc5bb7",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/simple_run1_g010_c19.json",
+    "source_sha256": "8410d3b3a8ab10d061513d13e127a64b4bff51feafb656c2ae378ceb7cb849e6",
+    "destination": "results/reference/final_comparisons/final/simple_run1_g010_c19.json",
+    "destination_sha256": "8410d3b3a8ab10d061513d13e127a64b4bff51feafb656c2ae378ceb7cb849e6",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/stateless_run2_g090_c24.csv",
+    "source_sha256": "6b7d965ba6aabaa1d77e58ef2e99dccfeba6b8f687944171b33853e45b10cec9",
+    "destination": "results/reference/final_comparisons/final/stateless_run2_g090_c24.csv",
+    "destination_sha256": "6b7d965ba6aabaa1d77e58ef2e99dccfeba6b8f687944171b33853e45b10cec9",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/learned_vs_random.json",
+    "source_sha256": "567ca8bc282c912ad7a47f8e90e8b6e7db0f68e6f21eeb6ea7b0f0e8af7d23a2",
+    "destination": "results/reference/final_comparisons/final/learned_vs_random.json",
+    "destination_sha256": "567ca8bc282c912ad7a47f8e90e8b6e7db0f68e6f21eeb6ea7b0f0e8af7d23a2",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed25.csv",
+    "source_sha256": "7660214834f861a4aa123d804943d852b9063a27fcb33f455bf792114417889f",
+    "destination": "results/reference/final_comparisons/final/fixed25.csv",
+    "destination_sha256": "7660214834f861a4aa123d804943d852b9063a27fcb33f455bf792114417889f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed10.csv",
+    "source_sha256": "8bb04a6e16e0cf7fab110c9c26c6c1f556e0461fe67aa382f687fb09c9caeaae",
+    "destination": "results/reference/final_comparisons/final/fixed10.csv",
+    "destination_sha256": "8bb04a6e16e0cf7fab110c9c26c6c1f556e0461fe67aa382f687fb09c9caeaae",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/stateless_run1_g140_c63.csv",
+    "source_sha256": "14d1c77dfab52b23ada501f26b513df6d18ba1b0b3b7e76005c7541746eb3103",
+    "destination": "results/reference/final_comparisons/final/stateless_run1_g140_c63.csv",
+    "destination_sha256": "14d1c77dfab52b23ada501f26b513df6d18ba1b0b3b7e76005c7541746eb3103",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/stateless_run2_g090_c24.json",
+    "source_sha256": "ef690c3591ada1a7bc7e09d25ff0c586ae4d48d35e78614c4ba81c83ac3d23f0",
+    "destination": "results/reference/final_comparisons/final/stateless_run2_g090_c24.json",
+    "destination_sha256": "ef690c3591ada1a7bc7e09d25ff0c586ae4d48d35e78614c4ba81c83ac3d23f0",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed10.json",
+    "source_sha256": "f44f4a39df85ead36b3f2d4bf9b6dc914bde081df91e9b5d19312747bf083503",
+    "destination": "results/reference/final_comparisons/final/fixed10.json",
+    "destination_sha256": "f44f4a39df85ead36b3f2d4bf9b6dc914bde081df91e9b5d19312747bf083503",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/simple_run2_g080_c29.json",
+    "source_sha256": "374f2c6b8a43a3e833f6618dd1ed7d45fc1618e46c550d3cc236c5ec5f827bd7",
+    "destination": "results/reference/final_comparisons/final/simple_run2_g080_c29.json",
+    "destination_sha256": "374f2c6b8a43a3e833f6618dd1ed7d45fc1618e46c550d3cc236c5ec5f827bd7",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/frequency_matched_random.json",
+    "source_sha256": "20eb0c944634b7977edc3f9bc1d754411f408a9824f5404f63d4aef8d01e8524",
+    "destination": "results/reference/final_comparisons/final/frequency_matched_random.json",
+    "destination_sha256": "20eb0c944634b7977edc3f9bc1d754411f408a9824f5404f63d4aef8d01e8524",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/recurrent_run1_g130_c45.csv",
+    "source_sha256": "85a3a6995b9d4e0a2e53202e0ce45acb9b7eece16370705db08d3f9e2fc1f392",
+    "destination": "results/reference/final_comparisons/final/recurrent_run1_g130_c45.csv",
+    "destination_sha256": "85a3a6995b9d4e0a2e53202e0ce45acb9b7eece16370705db08d3f9e2fc1f392",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed40.csv",
+    "source_sha256": "6d5b38957842222356fec7b8b440037376dc93943734acb927645d8afda13c5f",
+    "destination": "results/reference/final_comparisons/final/fixed40.csv",
+    "destination_sha256": "6d5b38957842222356fec7b8b440037376dc93943734acb927645d8afda13c5f",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/stateless_run3_g001_c26.json",
+    "source_sha256": "6f359ee85d459c93c6f79341f50e934717321bfd71feb33883a6611ee5ba6a87",
+    "destination": "results/reference/final_comparisons/final/stateless_run3_g001_c26.json",
+    "destination_sha256": "6f359ee85d459c93c6f79341f50e934717321bfd71feb33883a6611ee5ba6a87",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/final_comparisons/final/fixed45.json",
+    "source_sha256": "21c13c55a5b12dcffc9ef4869e455ae127cbfd4e65be1034febfc00331282c35",
+    "destination": "results/reference/final_comparisons/final/fixed45.json",
+    "destination_sha256": "21c13c55a5b12dcffc9ef4869e455ae127cbfd4e65be1034febfc00331282c35",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/simple_rule/rule.json",
+    "source_sha256": "0ba25bbe6e3d9ceefaa4017d58e254c89d0d84679b110ac21bc20f162f367176",
+    "destination": "results/reference/simple_rule/rule.json",
+    "destination_sha256": "57d9248a1434af49d01b260a29df5e3b15a244da4cdd7e31854e3feb642427ae",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/simple_rule/rule.txt",
+    "source_sha256": "4d68cc2c11da0d369fafeba93c62f494cf598d6b125a1717184bab266341a875",
+    "destination": "results/reference/simple_rule/rule.txt",
+    "destination_sha256": "4d68cc2c11da0d369fafeba93c62f494cf598d6b125a1717184bab266341a875",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/simple_rule/rule.py",
+    "source_sha256": "659843073b5f8a2964b0dc624d83a54204953ef462b676d2db06eae677b0a1dd",
+    "destination": "results/reference/simple_rule/rule.py",
+    "destination_sha256": "659843073b5f8a2964b0dc624d83a54204953ef462b676d2db06eae677b0a1dd",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/simple_narrow_passages_slower.json",
+    "source_sha256": "7676130951486bae8880ddc532558d011b95141b0f781a5c6a2584ba589e7455",
+    "destination": "results/reference/behaviour/simple_narrow_passages_slower.json",
+    "destination_sha256": "7676130951486bae8880ddc532558d011b95141b0f781a5c6a2584ba589e7455",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/simple_narrow_passages_faster.json",
+    "source_sha256": "fb412ca50468df606ee409517df5a32440d4fb4c15d08ddb8b05e51211c0012e",
+    "destination": "results/reference/behaviour/simple_narrow_passages_faster.json",
+    "destination_sha256": "fb412ca50468df606ee409517df5a32440d4fb4c15d08ddb8b05e51211c0012e",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/manifest.json",
+    "source_sha256": "c480c3cebcbf6881df695fb03d195a78e18a6c951f925b9d268603f24ef15ffb",
+    "destination": "results/reference/behaviour/manifest.json",
+    "destination_sha256": "c480c3cebcbf6881df695fb03d195a78e18a6c951f925b9d268603f24ef15ffb",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/learned_isolated_trunks_slower.json",
+    "source_sha256": "1f3a97905e5ad58fbec8c5b15789087c79db3f1fb11645a54cf3dd2e33386c55",
+    "destination": "results/reference/behaviour/learned_isolated_trunks_slower.json",
+    "destination_sha256": "1f3a97905e5ad58fbec8c5b15789087c79db3f1fb11645a54cf3dd2e33386c55",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/simple_public_generator_slower.json",
+    "source_sha256": "55e0a0765f813d5c307f5e2a32c519ddd6a1c307778f4cd270afd18641a25794",
+    "destination": "results/reference/behaviour/simple_public_generator_slower.json",
+    "destination_sha256": "55e0a0765f813d5c307f5e2a32c519ddd6a1c307778f4cd270afd18641a25794",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/learned_clustered_trunks_slower.json",
+    "source_sha256": "937a2460151427e0ffad1730217dea7c4b0648e6c89f864d86a8aff231f80321",
+    "destination": "results/reference/behaviour/learned_clustered_trunks_slower.json",
+    "destination_sha256": "937a2460151427e0ffad1730217dea7c4b0648e6c89f864d86a8aff231f80321",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/simple_public_generator_faster.json",
+    "source_sha256": "ff3f750932892fb9d1d0f1e662f7308eff1779d31df379ffa22dd282eda08197",
+    "destination": "results/reference/behaviour/simple_public_generator_faster.json",
+    "destination_sha256": "ff3f750932892fb9d1d0f1e662f7308eff1779d31df379ffa22dd282eda08197",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/simple_concave_pockets_faster.json",
+    "source_sha256": "a13978b039acaa7f316d82c9e88388f82c258e9abe29cd34dc25afca400bbf31",
+    "destination": "results/reference/behaviour/simple_concave_pockets_faster.json",
+    "destination_sha256": "a13978b039acaa7f316d82c9e88388f82c258e9abe29cd34dc25afca400bbf31",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/simple_clustered_trunks_slower.json",
+    "source_sha256": "a65e2152481c1ba4f8c1a89961eb1c098ccb27d3a9850394d80f5514ee69c594",
+    "destination": "results/reference/behaviour/simple_clustered_trunks_slower.json",
+    "destination_sha256": "a65e2152481c1ba4f8c1a89961eb1c098ccb27d3a9850394d80f5514ee69c594",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/simple_isolated_trunks_faster.json",
+    "source_sha256": "3c101b5ca5076900b242ba69ab7f1d0b72db4a7e2d6637e5adba3e2c3431243e",
+    "destination": "results/reference/behaviour/simple_isolated_trunks_faster.json",
+    "destination_sha256": "3c101b5ca5076900b242ba69ab7f1d0b72db4a7e2d6637e5adba3e2c3431243e",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/simple_clustered_trunks_faster.json",
+    "source_sha256": "4bc8aa960bf2b8d451c300e5c759fe4f713fdd9af9c18b8d2d3104002c72946e",
+    "destination": "results/reference/behaviour/simple_clustered_trunks_faster.json",
+    "destination_sha256": "4bc8aa960bf2b8d451c300e5c759fe4f713fdd9af9c18b8d2d3104002c72946e",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/learned_concave_pockets_slower.json",
+    "source_sha256": "349ddbe020dd6b8659e981e93abc69b4d0ecd8961b100489340b7326637d4ddb",
+    "destination": "results/reference/behaviour/learned_concave_pockets_slower.json",
+    "destination_sha256": "349ddbe020dd6b8659e981e93abc69b4d0ecd8961b100489340b7326637d4ddb",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/learned_isolated_trunks_faster.json",
+    "source_sha256": "c7c9b364167a9d1bb1147cb64c5362baf3f5edfe92967d1ea63b36fb11ae89a1",
+    "destination": "results/reference/behaviour/learned_isolated_trunks_faster.json",
+    "destination_sha256": "c7c9b364167a9d1bb1147cb64c5362baf3f5edfe92967d1ea63b36fb11ae89a1",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/learned_narrow_passages_faster.json",
+    "source_sha256": "22899de359b0c84583cfada4cf31bd6255551224501420d213a4c5df78ce6f59",
+    "destination": "results/reference/behaviour/learned_narrow_passages_faster.json",
+    "destination_sha256": "22899de359b0c84583cfada4cf31bd6255551224501420d213a4c5df78ce6f59",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/learned_public_generator_faster.json",
+    "source_sha256": "dd9d23df48c2ad084f9dd2d99fe97928498649ae59dc8d5d71bb4375e521429b",
+    "destination": "results/reference/behaviour/learned_public_generator_faster.json",
+    "destination_sha256": "dd9d23df48c2ad084f9dd2d99fe97928498649ae59dc8d5d71bb4375e521429b",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/simple_concave_pockets_slower.json",
+    "source_sha256": "b11f5ba540e1f9dcca73e5e8919091b30b37ffdacf7391537e56a6773ff04353",
+    "destination": "results/reference/behaviour/simple_concave_pockets_slower.json",
+    "destination_sha256": "b11f5ba540e1f9dcca73e5e8919091b30b37ffdacf7391537e56a6773ff04353",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/learned_clustered_trunks_faster.json",
+    "source_sha256": "49770db47864b0befdae80a248c7060772522d1ce7b198116f80334a957dda39",
+    "destination": "results/reference/behaviour/learned_clustered_trunks_faster.json",
+    "destination_sha256": "49770db47864b0befdae80a248c7060772522d1ce7b198116f80334a957dda39",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/learned_narrow_passages_slower.json",
+    "source_sha256": "b162fd0410015e19956de1fbdc76997fd76b8b7c28cbeeb25fba93c22dbb1ded",
+    "destination": "results/reference/behaviour/learned_narrow_passages_slower.json",
+    "destination_sha256": "b162fd0410015e19956de1fbdc76997fd76b8b7c28cbeeb25fba93c22dbb1ded",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/simple_isolated_trunks_slower.json",
+    "source_sha256": "26a32bc6c2ad9a682e205b982c349c62779dd124d5f5ec1fe5ad871da9003a19",
+    "destination": "results/reference/behaviour/simple_isolated_trunks_slower.json",
+    "destination_sha256": "26a32bc6c2ad9a682e205b982c349c62779dd124d5f5ec1fe5ad871da9003a19",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/learned_concave_pockets_faster.json",
+    "source_sha256": "8f56fdc99558f56375c899e9f61951114b75a48aea21e9b4fde7b9aff7bc43ce",
+    "destination": "results/reference/behaviour/learned_concave_pockets_faster.json",
+    "destination_sha256": "8f56fdc99558f56375c899e9f61951114b75a48aea21e9b4fde7b9aff7bc43ce",
+    "transformation": "path/name-only portability edits"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/angle_frequencies.csv",
+    "source_sha256": "2c59532b4fd035946ff4a50d5971113d8d72e7b839db1275d988f224c4ff9018",
+    "destination": "results/reference/behaviour/angle_frequencies.csv",
+    "destination_sha256": "2c59532b4fd035946ff4a50d5971113d8d72e7b839db1275d988f224c4ff9018",
+    "transformation": "byte-for-byte copy"
+  },
+  {
+    "source": "Adaptive_Turning_Tests/adaptive_turning_full_v3/results/full/behaviour/learned_public_generator_slower.json",
+    "source_sha256": "63c3e2be1fca5f45cc01abe310ad38541f865274cace8f5d3d9f07a304140657",
+    "destination": "results/reference/behaviour/learned_public_generator_slower.json",
+    "destination_sha256": "63c3e2be1fca5f45cc01abe310ad38541f865274cace8f5d3d9f07a304140657",
+    "transformation": "path/name-only portability edits"
+  }
+]

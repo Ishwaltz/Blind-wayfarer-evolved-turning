@@ -1,0 +1,81 @@
+{
+  "trials": 1000,
+  "layouts": 500,
+  "baseline_escape": 998,
+  "policy_escape": 997,
+  "baseline_destination": 960,
+  "policy_destination": 854,
+  "new_escape_failures": 1,
+  "new_destination_failures": 116,
+  "destination_rescues": 10,
+  "mean_cycle_change": 50.535545023696685,
+  "mean_path_change": 95.63981042654028,
+  "mean_budgeted_change": 745.762,
+  "cycle_intervals": {
+    "95": [
+      21.44118005481763,
+      79.03157523711864
+    ],
+    "97.5": [
+      16.58566552821952,
+      83.4946319106156
+    ]
+  },
+  "budgeted_intervals": {
+    "95": [
+      598.897425,
+      894.275675
+    ],
+    "97.5": [
+      578.6549625,
+      922.3504499999996
+    ]
+  },
+  "upper95_layout_new_failure_risk": 0.23591552813874658,
+  "faster": 417,
+  "slower": 418,
+  "candidate_improvement": false,
+  "primary_evidence": false,
+  "families": {
+    "legacy_public": {
+      "trials": 1000,
+      "layouts": 500,
+      "baseline_escape": 998,
+      "policy_escape": 997,
+      "baseline_destination": 960,
+      "policy_destination": 854,
+      "new_escape_failures": 1,
+      "new_destination_failures": 116,
+      "destination_rescues": 10,
+      "mean_cycle_change": 50.535545023696685,
+      "mean_path_change": 95.63981042654028,
+      "mean_budgeted_change": 745.762,
+      "cycle_intervals": {
+        "95": [
+          21.44118005481763,
+          79.03157523711864
+        ],
+        "97.5": [
+          16.58566552821952,
+          83.4946319106156
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          598.897425,
+          894.275675
+        ],
+        "97.5": [
+          578.6549625,
+          922.3504499999996
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.23591552813874658,
+      "faster": 417,
+      "slower": 418,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    }
+  },
+  "geometry_parameters": {}
+}

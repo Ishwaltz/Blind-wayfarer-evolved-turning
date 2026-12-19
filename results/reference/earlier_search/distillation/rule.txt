@@ -1,0 +1,25 @@
+|--- previous_angle_scaled <= -0.62
+|   |--- class: 10
+|--- previous_angle_scaled >  -0.62
+|   |--- cos_heading_change <= 1.00
+|   |   |--- cos_heading_change <= -0.57
+|   |   |   |--- sin_target_error <= -0.00
+|   |   |   |   |--- class: 50
+|   |   |   |--- sin_target_error >  -0.00
+|   |   |   |   |--- class: 25
+|   |   |--- cos_heading_change >  -0.57
+|   |   |   |--- log_forward_cycles <= 0.89
+|   |   |   |   |--- class: 30
+|   |   |   |--- log_forward_cycles >  0.89
+|   |   |   |   |--- class: 20
+|   |--- cos_heading_change >  1.00
+|   |   |--- blocked_right <= 0.50
+|   |   |   |--- cos_target_error <= 1.00
+|   |   |   |   |--- class: 30
+|   |   |   |--- cos_target_error >  1.00
+|   |   |   |   |--- class: 40
+|   |   |--- blocked_right >  0.50
+|   |   |   |--- cos_target_error <= 0.99
+|   |   |   |   |--- class: 30
+|   |   |   |--- cos_target_error >  0.99
+|   |   |   |   |--- class: 45

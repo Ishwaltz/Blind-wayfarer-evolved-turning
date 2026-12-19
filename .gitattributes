@@ -1,0 +1,6 @@
+*.csv -text
+*.npz -text
+*.npy -text
+*.pkl -text
+*.png -text
+*.pdf -text

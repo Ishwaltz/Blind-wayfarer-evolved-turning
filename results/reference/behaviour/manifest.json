@@ -1,0 +1,145 @@
+{
+  "examples": [
+    {
+      "file": "learned_clustered_trunks_faster",
+      "controller": "stateless_run1_g140_c63",
+      "layout_id": "final_clustered_trunks_0003_g2320003",
+      "trial": 1,
+      "cycle_change": 0
+    },
+    {
+      "file": "learned_clustered_trunks_slower",
+      "controller": "stateless_run1_g140_c63",
+      "layout_id": "final_clustered_trunks_0066_g2320066",
+      "trial": 3,
+      "cycle_change": 7
+    },
+    {
+      "file": "learned_concave_pockets_faster",
+      "controller": "stateless_run1_g140_c63",
+      "layout_id": "final_concave_pockets_0032_g2340032",
+      "trial": 2,
+      "cycle_change": -1
+    },
+    {
+      "file": "learned_concave_pockets_slower",
+      "controller": "stateless_run1_g140_c63",
+      "layout_id": "final_concave_pockets_0078_g2340078",
+      "trial": 0,
+      "cycle_change": 12
+    },
+    {
+      "file": "learned_isolated_trunks_faster",
+      "controller": "stateless_run1_g140_c63",
+      "layout_id": "final_isolated_trunks_0073_g2310073",
+      "trial": 3,
+      "cycle_change": -14
+    },
+    {
+      "file": "learned_isolated_trunks_slower",
+      "controller": "stateless_run1_g140_c63",
+      "layout_id": "final_isolated_trunks_0062_g2310062",
+      "trial": 0,
+      "cycle_change": 4
+    },
+    {
+      "file": "learned_narrow_passages_faster",
+      "controller": "stateless_run1_g140_c63",
+      "layout_id": "final_narrow_passages_0020_g2330020",
+      "trial": 2,
+      "cycle_change": -8
+    },
+    {
+      "file": "learned_narrow_passages_slower",
+      "controller": "stateless_run1_g140_c63",
+      "layout_id": "final_narrow_passages_0106_g2330106",
+      "trial": 0,
+      "cycle_change": 20
+    },
+    {
+      "file": "learned_public_generator_faster",
+      "controller": "stateless_run1_g140_c63",
+      "layout_id": "final_public_generator_0260_g2300260",
+      "trial": 3,
+      "cycle_change": -107
+    },
+    {
+      "file": "learned_public_generator_slower",
+      "controller": "stateless_run1_g140_c63",
+      "layout_id": "final_public_generator_0290_g2300290",
+      "trial": 3,
+      "cycle_change": 55
+    },
+    {
+      "file": "simple_clustered_trunks_faster",
+      "controller": "distilled_h1_d3_balanced",
+      "layout_id": "final_clustered_trunks_0004_g2320004",
+      "trial": 2,
+      "cycle_change": 0
+    },
+    {
+      "file": "simple_clustered_trunks_slower",
+      "controller": "distilled_h1_d3_balanced",
+      "layout_id": "final_clustered_trunks_0054_g2320054",
+      "trial": 3,
+      "cycle_change": 3
+    },
+    {
+      "file": "simple_concave_pockets_faster",
+      "controller": "distilled_h1_d3_balanced",
+      "layout_id": "final_concave_pockets_0031_g2340031",
+      "trial": 1,
+      "cycle_change": -5
+    },
+    {
+      "file": "simple_concave_pockets_slower",
+      "controller": "distilled_h1_d3_balanced",
+      "layout_id": "final_concave_pockets_0054_g2340054",
+      "trial": 0,
+      "cycle_change": 20
+    },
+    {
+      "file": "simple_isolated_trunks_faster",
+      "controller": "distilled_h1_d3_balanced",
+      "layout_id": "final_isolated_trunks_0049_g2310049",
+      "trial": 1,
+      "cycle_change": 0
+    },
+    {
+      "file": "simple_isolated_trunks_slower",
+      "controller": "distilled_h1_d3_balanced",
+      "layout_id": "final_isolated_trunks_0111_g2310111",
+      "trial": 3,
+      "cycle_change": 7
+    },
+    {
+      "file": "simple_narrow_passages_faster",
+      "controller": "distilled_h1_d3_balanced",
+      "layout_id": "final_narrow_passages_0054_g2330054",
+      "trial": 1,
+      "cycle_change": -21
+    },
+    {
+      "file": "simple_narrow_passages_slower",
+      "controller": "distilled_h1_d3_balanced",
+      "layout_id": "final_narrow_passages_0065_g2330065",
+      "trial": 0,
+      "cycle_change": 4
+    },
+    {
+      "file": "simple_public_generator_faster",
+      "controller": "distilled_h1_d3_balanced",
+      "layout_id": "final_public_generator_0207_g2300207",
+      "trial": 3,
+      "cycle_change": -43
+    },
+    {
+      "file": "simple_public_generator_slower",
+      "controller": "distilled_h1_d3_balanced",
+      "layout_id": "final_public_generator_0060_g2300060",
+      "trial": 2,
+      "cycle_change": 6
+    }
+  ],
+  "interpretation": "Descriptive illustrations, selected after testing; not independent evidence of a causal mechanism. Replays match saved outcomes exactly."
+}

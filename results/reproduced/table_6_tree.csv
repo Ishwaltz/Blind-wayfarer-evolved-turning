@@ -1,0 +1,11 @@
+split,family,trials,paired_arrivals,path_change_m,cycle_change,arrivals_lost
+final,clustered_trunks,500,500,-0.7757000000000001,-2.274,0
+final,concave_pockets,500,500,-0.24750000000000003,6.848,0
+final,isolated_trunks,500,500,-0.4108,2.384,0
+final,narrow_passages,500,500,-1.6007000000000002,-13.594,0
+final,public_generator,2000,1919,-2.1961698801459093,-21.85773840541949,11
+information_confirmation,clustered_trunks,500,500,-0.9707000000000001,-4.842,0
+information_confirmation,concave_pockets,500,500,-0.42480000000000007,3.144,0
+information_confirmation,isolated_trunks,500,500,-0.275,4.024,0
+information_confirmation,narrow_passages,500,500,-1.5477,-12.49,0
+information_confirmation,public_generator,2000,1930,-2.1312953367875647,-22.45440414507772,8

@@ -1,0 +1,4 @@
+method,trials,escapes,arrivals,other_exits,timeouts,arrivals_gained,arrivals_lost,paired_arrivals,path_saved_m,path_saving_ci_low_m,path_saving_ci_high_m,cycles_saved,cycle_saving_ci_low,cycle_saving_ci_high
+Fixed 30°,4000,3997,3930,67,3,0,0,3930,-0.0,-0.0,-0.0,-0.0,-0.0,-0.0
+Learned feedforward policy,4000,3997,3984,13,3,62,8,3922,1.2139469658337585,0.6304853239576617,1.7575769140377202,6.978837327893932,-1.690026168013611,15.054654975679702
+Extracted depth-three tree,4000,3995,3980,15,5,61,11,3919,1.4625669813727993,0.9703539086693844,1.9654189151450876,11.549630007655015,4.18475236150115,19.155494727895775

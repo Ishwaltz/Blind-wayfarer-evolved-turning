@@ -1,0 +1,745 @@
+{
+  "trials": 4000,
+  "layouts": 1000,
+  "baseline_escape": 3997,
+  "policy_escape": 3999,
+  "baseline_destination": 3930,
+  "policy_destination": 3997,
+  "new_escape_failures": 0,
+  "new_destination_failures": 2,
+  "destination_rescues": 69,
+  "mean_cycle_change": 108.2866598778004,
+  "mean_path_change": 85.63391038696538,
+  "mean_budgeted_change": -0.843,
+  "cycle_intervals": {
+    "95": [
+      96.7535817572993,
+      119.77909250871821
+    ],
+    "97.5": [
+      95.21515006152629,
+      121.41474580999751
+    ]
+  },
+  "budgeted_intervals": {
+    "95": [
+      -35.38796875,
+      31.32676249999996
+    ],
+    "97.5": [
+      -40.51015625,
+      35.849234374999995
+    ]
+  },
+  "upper95_layout_new_failure_risk": 0.006282284546723426,
+  "faster": 543,
+  "slower": 3356,
+  "candidate_improvement": false,
+  "primary_evidence": false,
+  "families": {
+    "clustered_trunks": {
+      "trials": 500,
+      "layouts": 125,
+      "baseline_escape": 500,
+      "policy_escape": 500,
+      "baseline_destination": 500,
+      "policy_destination": 500,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 1.39,
+      "mean_path_change": -21.358,
+      "mean_budgeted_change": 1.39,
+      "cycle_intervals": {
+        "95": [
+          -2.42015,
+          5.144099999999999
+        ],
+        "97.5": [
+          -2.983025,
+          5.767124999999998
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          -2.42015,
+          5.144099999999999
+        ],
+        "97.5": [
+          -2.983025,
+          5.767124999999998
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.02368095751033484,
+      "faster": 104,
+      "slower": 378,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "concave_pockets": {
+      "trials": 500,
+      "layouts": 125,
+      "baseline_escape": 500,
+      "policy_escape": 500,
+      "baseline_destination": 500,
+      "policy_destination": 500,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 103.922,
+      "mean_path_change": 100.076,
+      "mean_budgeted_change": 103.922,
+      "cycle_intervals": {
+        "95": [
+          91.7993,
+          115.82089999999998
+        ],
+        "97.5": [
+          90.37595,
+          117.923025
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          91.7993,
+          115.82089999999998
+        ],
+        "97.5": [
+          90.37595,
+          117.923025
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.02368095751033484,
+      "faster": 37,
+      "slower": 463,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "isolated_trunks": {
+      "trials": 500,
+      "layouts": 125,
+      "baseline_escape": 500,
+      "policy_escape": 500,
+      "baseline_destination": 500,
+      "policy_destination": 500,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 12.886,
+      "mean_path_change": -3.762,
+      "mean_budgeted_change": 12.886,
+      "cycle_intervals": {
+        "95": [
+          10.533850000000001,
+          15.258049999999999
+        ],
+        "97.5": [
+          10.164975,
+          15.566049999999999
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          10.533850000000001,
+          15.258049999999999
+        ],
+        "97.5": [
+          10.164975,
+          15.566049999999999
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.02368095751033484,
+      "faster": 74,
+      "slower": 418,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "narrow_passages": {
+      "trials": 500,
+      "layouts": 125,
+      "baseline_escape": 500,
+      "policy_escape": 500,
+      "baseline_destination": 500,
+      "policy_destination": 500,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 128.338,
+      "mean_path_change": 104.086,
+      "mean_budgeted_change": 128.338,
+      "cycle_intervals": {
+        "95": [
+          115.5873,
+          139.9642
+        ],
+        "97.5": [
+          113.296575,
+          141.669275
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          115.5873,
+          139.9642
+        ],
+        "97.5": [
+          113.296575,
+          141.669275
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.02368095751033484,
+      "faster": 23,
+      "slower": 477,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "public_generator": {
+      "trials": 2000,
+      "layouts": 500,
+      "baseline_escape": 1997,
+      "policy_escape": 1999,
+      "baseline_destination": 1930,
+      "policy_destination": 1997,
+      "new_escape_failures": 0,
+      "new_destination_failures": 2,
+      "destination_rescues": 69,
+      "mean_cycle_change": 156.68153526970954,
+      "mean_path_change": 128.03371369294607,
+      "mean_budgeted_change": -63.32,
+      "cycle_intervals": {
+        "95": [
+          134.3727154851636,
+          179.10246563994792
+        ],
+        "97.5": [
+          131.27632604983148,
+          182.29419334163245
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          -131.7675125,
+          4.382649999999998
+        ],
+        "97.5": [
+          -144.32539375,
+          11.03506249999997
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.012537605409672668,
+      "faster": 305,
+      "slower": 1620,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    }
+  },
+  "geometry_parameters": {
+    "narrow_passages:gap_px=12": {
+      "trials": 128,
+      "layouts": 32,
+      "baseline_escape": 128,
+      "policy_escape": 128,
+      "baseline_destination": 128,
+      "policy_destination": 128,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 147.546875,
+      "mean_path_change": 128.5546875,
+      "mean_budgeted_change": 147.546875,
+      "cycle_intervals": {
+        "95": [
+          137.3669921875,
+          157.5001953125
+        ],
+        "97.5": [
+          135.8279296875,
+          159.16845703125
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          137.3669921875,
+          157.5001953125
+        ],
+        "97.5": [
+          135.8279296875,
+          159.16845703125
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.08936819898626476,
+      "faster": 1,
+      "slower": 127,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "narrow_passages:gap_px=20": {
+      "trials": 124,
+      "layouts": 31,
+      "baseline_escape": 124,
+      "policy_escape": 124,
+      "baseline_destination": 124,
+      "policy_destination": 124,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 149.78225806451613,
+      "mean_path_change": 129.17741935483872,
+      "mean_budgeted_change": 149.78225806451613,
+      "cycle_intervals": {
+        "95": [
+          138.06431451612903,
+          163.42923387096772
+        ],
+        "97.5": [
+          136.42721774193546,
+          165.4602822580645
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          138.06431451612903,
+          163.42923387096772
+        ],
+        "97.5": [
+          136.42721774193546,
+          165.4602822580645
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.09211405994732372,
+      "faster": 1,
+      "slower": 123,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "narrow_passages:gap_px=36": {
+      "trials": 124,
+      "layouts": 31,
+      "baseline_escape": 124,
+      "policy_escape": 124,
+      "baseline_destination": 124,
+      "policy_destination": 124,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 122.48387096774194,
+      "mean_path_change": 96.83870967741936,
+      "mean_budgeted_change": 122.48387096774194,
+      "cycle_intervals": {
+        "95": [
+          92.13689516129033,
+          147.0241935483871
+        ],
+        "97.5": [
+          87.99566532258065,
+          149.47600806451612
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          92.13689516129033,
+          147.0241935483871
+        ],
+        "97.5": [
+          87.99566532258065,
+          149.47600806451612
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.09211405994732372,
+      "faster": 9,
+      "slower": 115,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "narrow_passages:gap_px=64": {
+      "trials": 124,
+      "layouts": 31,
+      "baseline_escape": 124,
+      "policy_escape": 124,
+      "baseline_destination": 124,
+      "policy_destination": 124,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 92.91935483870968,
+      "mean_path_change": 60.983870967741936,
+      "mean_budgeted_change": 92.91935483870968,
+      "cycle_intervals": {
+        "95": [
+          56.01451612903226,
+          125.083064516129
+        ],
+        "97.5": [
+          50.217137096774195,
+          128.56159274193547
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          56.01451612903226,
+          125.083064516129
+        ],
+        "97.5": [
+          50.217137096774195,
+          128.56159274193547
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.09211405994732372,
+      "faster": 12,
+      "slower": 112,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "narrow_passages:stagger_px=0": {
+      "trials": 176,
+      "layouts": 44,
+      "baseline_escape": 176,
+      "policy_escape": 176,
+      "baseline_destination": 176,
+      "policy_destination": 176,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 92.85795454545455,
+      "mean_path_change": 58.61931818181818,
+      "mean_budgeted_change": 92.85795454545455,
+      "cycle_intervals": {
+        "95": [
+          60.57940340909091,
+          122.69957386363636
+        ],
+        "97.5": [
+          56.18678977272727,
+          125.83288352272727
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          60.57940340909091,
+          122.69957386363636
+        ],
+        "97.5": [
+          56.18678977272727,
+          125.83288352272727
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.06581877114493394,
+      "faster": 21,
+      "slower": 155,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "narrow_passages:stagger_px=40": {
+      "trials": 164,
+      "layouts": 41,
+      "baseline_escape": 164,
+      "policy_escape": 164,
+      "baseline_destination": 164,
+      "policy_destination": 164,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 144.78658536585365,
+      "mean_path_change": 124.89634146341463,
+      "mean_budgeted_change": 144.78658536585365,
+      "cycle_intervals": {
+        "95": [
+          137.52423780487806,
+          151.02454268292684
+        ],
+        "97.5": [
+          136.49626524390243,
+          151.8780487804878
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          137.52423780487806,
+          151.02454268292684
+        ],
+        "97.5": [
+          136.49626524390243,
+          151.8780487804878
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.07046111727016406,
+      "faster": 2,
+      "slower": 162,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "narrow_passages:stagger_px=100": {
+      "trials": 160,
+      "layouts": 40,
+      "baseline_escape": 160,
+      "policy_escape": 160,
+      "baseline_destination": 160,
+      "policy_destination": 160,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 150.50625,
+      "mean_path_change": 132.76875,
+      "mean_budgeted_change": 150.50625,
+      "cycle_intervals": {
+        "95": [
+          142.6375,
+          158.56875
+        ],
+        "97.5": [
+          141.33734375,
+          159.6690625
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          142.6375,
+          158.56875
+        ],
+        "97.5": [
+          141.33734375,
+          159.6690625
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.07215752450551455,
+      "faster": 0,
+      "slower": 160,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "concave_pockets:mouth_px=32": {
+      "trials": 168,
+      "layouts": 42,
+      "baseline_escape": 168,
+      "policy_escape": 168,
+      "baseline_destination": 168,
+      "policy_destination": 168,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 72.46428571428571,
+      "mean_path_change": 67.92857142857143,
+      "mean_budgeted_change": 72.46428571428571,
+      "cycle_intervals": {
+        "95": [
+          48.67693452380953,
+          97.48452380952378
+        ],
+        "97.5": [
+          45.314732142857146,
+          100.47938988095238
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          48.67693452380953,
+          97.48452380952378
+        ],
+        "97.5": [
+          45.314732142857146,
+          100.47938988095238
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.06884260784039488,
+      "faster": 27,
+      "slower": 141,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "concave_pockets:mouth_px=64": {
+      "trials": 168,
+      "layouts": 42,
+      "baseline_escape": 168,
+      "policy_escape": 168,
+      "baseline_destination": 168,
+      "policy_destination": 168,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 122.67857142857143,
+      "mean_path_change": 123.18452380952381,
+      "mean_budgeted_change": 122.67857142857143,
+      "cycle_intervals": {
+        "95": [
+          100.51175595238095,
+          145.14538690476186
+        ],
+        "97.5": [
+          97.52857142857142,
+          148.89285714285714
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          100.51175595238095,
+          145.14538690476186
+        ],
+        "97.5": [
+          97.52857142857142,
+          148.89285714285714
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.06884260784039488,
+      "faster": 6,
+      "slower": 162,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "concave_pockets:mouth_px=128": {
+      "trials": 164,
+      "layouts": 41,
+      "baseline_escape": 164,
+      "policy_escape": 164,
+      "baseline_destination": 164,
+      "policy_destination": 164,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 116.9329268292683,
+      "mean_path_change": 109.33536585365853,
+      "mean_budgeted_change": 116.9329268292683,
+      "cycle_intervals": {
+        "95": [
+          106.33445121951219,
+          127.45289634146339
+        ],
+        "97.5": [
+          104.7984756097561,
+          128.93620426829267
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          106.33445121951219,
+          127.45289634146339
+        ],
+        "97.5": [
+          104.7984756097561,
+          128.93620426829267
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.07046111727016406,
+      "faster": 4,
+      "slower": 160,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "concave_pockets:depth_px=40": {
+      "trials": 168,
+      "layouts": 42,
+      "baseline_escape": 168,
+      "policy_escape": 168,
+      "baseline_destination": 168,
+      "policy_destination": 168,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 80.28571428571429,
+      "mean_path_change": 74.73809523809524,
+      "mean_budgeted_change": 80.28571428571429,
+      "cycle_intervals": {
+        "95": [
+          69.35699404761905,
+          90.815625
+        ],
+        "97.5": [
+          67.58333333333333,
+          92.23563988095238
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          69.35699404761905,
+          90.815625
+        ],
+        "97.5": [
+          67.58333333333333,
+          92.23563988095238
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.06884260784039488,
+      "faster": 13,
+      "slower": 155,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "concave_pockets:depth_px=80": {
+      "trials": 168,
+      "layouts": 42,
+      "baseline_escape": 168,
+      "policy_escape": 168,
+      "baseline_destination": 168,
+      "policy_destination": 168,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 93.69047619047619,
+      "mean_path_change": 85.52380952380952,
+      "mean_budgeted_change": 93.69047619047619,
+      "cycle_intervals": {
+        "95": [
+          72.26785714285714,
+          114.67276785714286
+        ],
+        "97.5": [
+          68.7938244047619,
+          117.22924107142858
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          72.26785714285714,
+          114.67276785714286
+        ],
+        "97.5": [
+          68.7938244047619,
+          117.22924107142858
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.06884260784039488,
+      "faster": 13,
+      "slower": 155,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    },
+    "concave_pockets:depth_px=140": {
+      "trials": 164,
+      "layouts": 41,
+      "baseline_escape": 164,
+      "policy_escape": 164,
+      "baseline_destination": 164,
+      "policy_destination": 164,
+      "new_escape_failures": 0,
+      "new_destination_failures": 0,
+      "destination_rescues": 0,
+      "mean_cycle_change": 138.6158536585366,
+      "mean_path_change": 140.9390243902439,
+      "mean_budgeted_change": 138.6158536585366,
+      "cycle_intervals": {
+        "95": [
+          114.3952743902439,
+          163.59298780487802
+        ],
+        "97.5": [
+          111.64291158536585,
+          166.79268292682926
+        ]
+      },
+      "budgeted_intervals": {
+        "95": [
+          114.3952743902439,
+          163.59298780487802
+        ],
+        "97.5": [
+          111.64291158536585,
+          166.79268292682926
+        ]
+      },
+      "upper95_layout_new_failure_risk": 0.07046111727016406,
+      "faster": 11,
+      "slower": 153,
+      "candidate_improvement": false,
+      "primary_evidence": false
+    }
+  }
+}

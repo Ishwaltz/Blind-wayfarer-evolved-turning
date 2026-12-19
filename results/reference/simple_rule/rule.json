@@ -1,0 +1,86 @@
+{
+  "history": 1,
+  "groups": [
+    "heading",
+    "progress",
+    "contact_stage",
+    "previous_action",
+    "turn_counter"
+  ],
+  "tree": {
+    "feature": 5,
+    "name": "lag0_log_elapsed_cycles",
+    "threshold": 0.19411838799715042,
+    "left": {
+      "feature": 7,
+      "name": "lag0_previous_angle_scaled",
+      "threshold": 0.25,
+      "left": {
+        "feature": 1,
+        "name": "lag0_cos_heading_error",
+        "threshold": 0.3416828066110611,
+        "left": {
+          "angle": 40
+        },
+        "right": {
+          "angle": 45
+        }
+      },
+      "right": {
+        "angle": 35
+      }
+    },
+    "right": {
+      "feature": 2,
+      "name": "lag0_sin_heading_change",
+      "threshold": 0.11254973709583282,
+      "left": {
+        "feature": 4,
+        "name": "lag0_log_forward_commands",
+        "threshold": 0.9094396531581879,
+        "left": {
+          "angle": 10
+        },
+        "right": {
+          "angle": 30
+        }
+      },
+      "right": {
+        "feature": 6,
+        "name": "lag0_blocked",
+        "threshold": 0.5,
+        "left": {
+          "angle": 15
+        },
+        "right": {
+          "angle": 20
+        }
+      }
+    }
+  },
+  "source": {
+    "name": "distilled_h1_d3_balanced",
+    "kind": "distilled",
+    "file": "results/reference/distillation/distilled_h1_d3_balanced.pkl",
+    "history": 1,
+    "depth": 3,
+    "class_weight": "balanced",
+    "training_agreement": 0.5738284703801945,
+    "constant30_agreement": 0.03274120515499826,
+    "selection": {
+      "rank": [
+        0,
+        0,
+        0,
+        -99.272
+      ],
+      "new_escape": 0,
+      "new_destination": 0,
+      "destination_failures": 0,
+      "mean_destination_budgeted_cycle_change": -99.272,
+      "mean_path_change": -37.62,
+      "non30_fraction": 0.9630923513213596,
+      "exploration_score": -99.272
+    }
+  }
+}

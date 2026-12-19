@@ -1,0 +1,16 @@
+{
+  "trials": 4000,
+  "escapes": 3994,
+  "arrivals": 3986,
+  "other_exits": 8,
+  "timeouts": 6,
+  "arrivals_gained": 56,
+  "arrivals_lost": 8,
+  "paired_arrivals": 3930,
+  "path_saved_m": 1.4561068702290076,
+  "path_saving_ci_low_m": 1.0053815039281058,
+  "path_saving_ci_high_m": 1.9257711278172671,
+  "cycles_saved": 12.320356234096693,
+  "cycle_saving_ci_low": 5.508373815748661,
+  "cycle_saving_ci_high": 19.340136752269498
+}
